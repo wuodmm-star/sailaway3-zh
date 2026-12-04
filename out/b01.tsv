@@ -1,0 +1,250 @@
+"[language]"	[language]
+"[mast]"	[mast]
+"[sail]"	[sail]
+"[side]"	[side]
+"[count] competitors"	[count] 名参赛者
+"[count] participants"	[count] 名参与者
+"[count] sailors"	[count] 名水手
+"[count] subscriptions"	[count] 个报名
+"[percentage] furled"	已卷起 [percentage]
+"[size] members"	[size] 名成员
+"[time] underway"	已航行 [time]
+"Add [name]"	添加[name]
+"All [sailortype]"	全部[sailortype]
+"Balance [credits]"	余额 [credits]
+"Building [osmid]"	建筑 [osmid]
+"by [name]"	作者：[name]
+"By [usrname]"	作者：[usrname]
+"Finished [datetime]"	完成于 [datetime]
+"Finished [duration]"	用时 [duration] 完成
+"in [boatdesign]"	驾驶 [boatdesign]
+"max. [max]"	最大 [max]
+"mean [level]m"	平均 [level] 米
+"Pull [hardware]"	拉动[hardware]
+"rank [rank]"	第 [rank] 名
+"Salary [name]"	[name] 的薪水
+"Size: [size]"	大小：[size]
+"Started [time]"	开始于 [time]
+"tide [level]m"	潮位 [level] 米
+"To [time]"	至 [time]
+"[boat] passed [mark]"	[boat] 已通过 [mark]
+"[count] record attempts"	[count] 次纪录挑战
+"[count] waypoints ahead"	前方还有 [count] 个航点
+"[miles]nm. in [days]"	[days] 内航行 [miles] 海里
+"[sailingstatus] at [positionSpeedAndHeading]"	[sailingstatus]，位于 [positionSpeedAndHeading]
+"[year], quarter [quarter]"	[year] 年第 [quarter] 季度
+"day total [miles]nm."	当日合计 [miles] 海里
+"Duration [duration] minutes"	时长 [duration] 分钟
+"Go to [url]"	前往 [url]
+"Initial fee [amount]"	入会费 [amount]
+"Maintain AWA [awa]"	保持视风角 [awa]
+"Maintain HDG [hdg]"	保持航向 [hdg]
+"Maintain TWA [twa]"	保持真风角 [twa]
+"Membership fee [amount]"	会费 [amount]
+"Membership fee [name]"	[name] 会费
+"Pay to [name]"	支付给 [name]
+"Performance weight [weight]"	性能权重 [weight]
+"Rent berth [name]"	租用泊位 [name]
+"Rent for [name]"	[name] 的租金
+"Show [count] reviews..."	查看 [count] 条评价...
+"Sold [x] times"	已售出 [x] 次
+"Start route [route]"	开始航线 [route]
+"Subcription for [event]"	报名 [event]
+"Subscription [amount] bubbles"	报名费 [amount] 泡泡
+"[friend] subscribed for [sailevent]"	[friend] 报名了 [sailevent]
+"[miles] miles in [days]"	[days] 内航行 [miles] 海里
+"[name] accepted your invitation"	[name] 接受了你的邀请
+"[name] came on board"	[name] 登船了
+"[name] is on board"	[name] 在船上
+"[name] left the boat"	[name] 离开了船
+"Backups for [latitude], [longitude]"	[latitude], [longitude] 的备份
+"Click to replace: [light]"	点击替换：[light]
+"Current balance [amount] bubbles"	当前余额 [amount] 泡泡
+"Instrument [item] by [user]"	仪表 [item]，作者 [user]
+"Livery [item] by [user]"	涂装 [item]，作者 [user]
+"Prize money from [event]"	[event] 的奖金
+"Raise the [sail] first"	请先升起[sail]
+"Replaces fixed light: [light]"	替换固定灯标：[light]
+"You have [balance] bubbles"	你有 [balance] 泡泡
+"[count] new screenshots were uploaded"	已上传 [count] 张新截图
+"[dist] nm to next mark"	距下一个航标 [dist] 海里
+"[distance] nm to next mark"	距下一个航标 [distance] 海里
+"[name] has left the boat"	[name] 已离开船
+"[name] is the new helmsman"	[name] 成为新的舵手
+"[name] no longer on board"	[name] 已不在船上
+"[usrName] finished 1st in [sailevent]"	[usrName] 在 [sailevent] 中获得第一名
+"Backups for edits by [sailor]"	[sailor] 编辑内容的备份
+"Boat design [item] by [user]"	船型设计 [item]，作者 [user]
+"Deck layout [item] by [user]"	甲板布局 [item]，作者 [user]
+"Offline speed reduced by [value]%"	离线航速降低 [value]%
+"Unable to read file [filepath]"	无法读取文件 [filepath]
+"[amountinkg] kg. food, [amountinltr] l. water"	[amountinkg] 公斤食物，[amountinltr] 升淡水
+"[usrName] published a new [eventtype] [eventname]"	[usrName] 发布了新的[eventtype]：[eventname]
+"[usrName] published a new instrument [objectname]"	[usrName] 发布了新仪表：[objectname]
+"[usrName] published a new livery [objectname]"	[usrName] 发布了新涂装：[objectname]
+"[usrName] published a new suggestion [objectname]"	[usrName] 发布了新建议：[objectname]
+"[usrName] published a new tutorial [objectname]"	[usrName] 发布了新教程：[objectname]
+"Boat has sailed [dist]nm in [time]"	船已在 [time] 内航行 [dist] 海里
+"You've got plenty of bubbles ([balance])"	你的泡泡还很多（[balance]）
+"Your membership with [club] was accepted"	你加入 [club] 的申请已通过
+"Your membership with [club] was declined"	你加入 [club] 的申请被拒绝
+"[distance] nm to mark [nr] of [count]"	距第 [nr]/[count] 个航标 [distance] 海里
+"[usrName] published a new boat design [objectname]"	[usrName] 发布了新船型设计：[objectname]
+"[usrName] published a new deck layout [objectname]"	[usrName] 发布了新甲板布局：[objectname]
+"Copy this boat to a new [boat]"	把这艘船复制成一艘新[boat]
+"Since you were last online at [lastonlinetime]"	自你上次在线（[lastonlinetime]）以来
+"Texture is scaled from [frompixels] to [topixels]"	纹理已从 [frompixels] 缩放到 [topixels]
+"The [eventtype] [eventname] will start in [time]"	[eventtype]“[eventname]”将在 [time] 后开始
+"You pay [periodic] bubbles per 3 months."	你每 3 个月支付 [periodic] 泡泡。
+"[name] changed monthly fee of [club] to [amount]"	[name] 将 [club] 的月费改为 [amount]
+"[name] changed subscription fee of [club] to [amount]"	[name] 将 [club] 的报名费改为 [amount]
+"Add a new [boat] with this boat design"	用此船型设计新增一艘[boat]
+"Since you last sailed this boat at [lastonlinetime]"	自你上次驾驶这艘船（[lastonlinetime]）以来
+"Your friend [name] is sailing online at [coords]"	你的好友 [name] 正在 [coords] 在线航行
+"[usrName] now holds the record for [sailevent] in [time]"	[usrName] 以 [time] 创下 [sailevent] 的新纪录
+"[usrName] published a new article for [refName] entitled \"[title]\""	[usrName] 为 [refName] 发布了新文章《[title]》
+"Would you like to become a member of [cluborteam]?"	你想成为 [cluborteam] 的成员吗？
+"Would you like you become a member of [cluborteam]?"	你想成为 [cluborteam] 的成员吗？
+"You pay a one time fee of [initial] bubbles."	你需一次性支付 [initial] 泡泡。
+"The area [area] of [clubname] can be edited by you"	你可以编辑 [clubname] 的区域 [area]
+"Use [key] and [key] or mouse scroll wheel to adjust"	使用 [key] 和 [key] 或鼠标滚轮调整
+"Would you like to teleport to my location at [latitude], [longitude]?"	要传送到我所在的位置 [latitude], [longitude] 吗？
+"You have [water]l. water and [food]kg. food left for [crew] people"	[crew] 人还剩 [water] 升淡水和 [food] 公斤食物
+"Would you like you to teleport to my location at [latitude], [longitude]?"	要传送到我所在的位置 [latitude], [longitude] 吗？
+"Nearest other entry [level]m.\nat [distance] miles [dir] ([coordinates]), radius [radius]°\nby [name]"	最近的其他条目 [level] 米。\n位于 [dir] [distance] 英里处（[coordinates]），半径 [radius]°\n提交者 [name]
+"The area [area] can only be edited by the commodore or architect of [clubname]"	区域 [area] 只能由 [clubname] 的会长或建筑师编辑
+"You pay a one time fee of [initial] bubbles if accepted by the club."	俱乐部接受后，你需一次性支付 [initial] 泡泡。
+"Nearest other entry: Algae [algae]%, mud [mud]%.\nat [distance] miles [dir] ([coordinates]), radius [radius]°\nby [name]"	最近的其他条目：藻类 [algae]%，淤泥 [mud]%。\n位于 [dir] [distance] 英里处（[coordinates]），半径 [radius]°\n提交者 [name]
+"You pay [initial] bubbles for the first 3 months and [periodic] bubbles per 3 months after that."	前 3 个月支付 [initial] 泡泡，之后每 3 个月支付 [periodic] 泡泡。
+"Nearest other entry: Tone [hue]%, intensity [sat]%, brightness [br]%.\nat [distance] miles [dir] ([coordinates]), radius [radius]°\nby [name]"	最近的其他条目：色调 [hue]%，饱和度 [sat]%，亮度 [br]%。\n位于 [dir] [distance] 英里处（[coordinates]），半径 [radius]°\n提交者 [name]
+"You are now the proud owner of the livery: [item]. Edit the appearance of your boat and choose \"Apply livery\"."	你现在拥有涂装：[item]。编辑船的外观并选择“应用涂装”。
+"You are now the proud owner of the boat design: [item]. Use it to fill as many empty boat slots as you like."	你现在拥有船型设计：[item]。可以用它填满任意数量的空船位。
+"You are now the proud owner of the deck layout: [item]. Edit the deck layout of your boat and choose \"Apply deck layout\"."	你现在拥有甲板布局：[item]。编辑船的甲板布局并选择“应用甲板布局”。
+"1st reef"	第一道缩帆
+"2nd reef"	第二道缩帆
+"3rd reef"	第三道缩帆
+"4K UHD"	4K 超高清
+"8K UHD"	8K 超高清
+"Access denied"	拒绝访问
+"Activity Timespan"	活动时间范围
+"Actual rankings"	实时排名
+"Adaptive Batching"	-
+"Adaptive Decals"	-
+"Adaptive Framerate"	-
+"Adaptive Lut"	-
+"Adaptive MSAA"	-
+"Adaptive Physics"	-
+"Adaptive Resolution"	-
+"Adaptive Sorting"	-
+"Adaptive Transparency"	-
+"Add boat"	添加船只
+"Add display..."	添加显示屏...
+"Add seamark"	添加航标
+"Add waypoint"	添加航点
+"Albedo Settings"	-
+"All manual"	全部手动
+"All sailors"	所有水手
+"All types"	所有类型
+"All users"	所有用户
+"Allow AR"	-
+"Already exists"	已存在
+"Any Key"	任意键
+"ap. J.-C."	-
+"Assertion failure."	-
+"Asset '"	-
+"async cmd"	-
+"Average frametime"	-
+"Avg frametime"	-
+"Bad address"	-
+"Bad length"	-
+"Balance correction"	平衡修正
+"BAR Barometer"	BAR 气压计
+"Bare hull"	裸船体
+"barrier ^"	-
+"Base Scaler"	-
+"Basic Constraints"	-
+"Basic provider"	-
+"beam bow"	船首宽度
+"beam hull"	船体宽度
+"beam midhull"	船中宽度
+"beam sidehull"	侧体宽度
+"beam stern"	船尾宽度
+"beam waterline"	水线宽度
+"Black Texture"	-
+"Black Texture3D"	-
+"Blit SSAO"	-
+"Blue Sky"	蓝天
+"Boat data"	船只数据
+"Boat model"	船只模型
+"Boat slot"	船位
+"Bought bubbles"	已购泡泡
+"Button (Legacy)"	-
+"Buy instrument"	购买仪表
+"Buy livery"	购买涂装
+"cabin height"	舱室高度
+"Camera Switcher"	-
+"Cancel route"	取消航线
+"Canting keel"	摆动龙骨
+"Caps Lock"	大写锁定
+"Centerboard left"	左中插板
+"Centerboard right"	右中插板
+"centerboard width"	中插板宽度
+"Child '"	-
+"City buildings"	城市建筑
+"Clear Targets"	-
+"Clear Texture"	-
+"Click Count"	-
+"Clipmap plane"	-
+"Clipmap ring"	-
+"Clipmap skirt"	-
+"Code 0"	零号帆
+"Collect drone"	收回无人机
+"Compute speed"	计算航速
+"Connection refused"	连接被拒绝
+"Content Type"	-
+"Control '"	-
+"Copy Color"	-
+"Copy Depth"	-
+"Copy nothing"	不复制
+"Copying bitfields"	-
+"Coursemark passed"	已通过航线标
+"CPU frametime"	-
+"Create instrument"	创建仪表
+"Create livery"	创建涂装
+"Culled Primitives"	-
+"D-pad down"	方向键下
+"D-pad left"	方向键左
+"D-pad right"	方向键右
+"D-pad up"	方向键上
+"Dark Soil"	深色土壤
+"Daydream HMD"	-
+"deck height"	甲板高度
+"Deck layout"	甲板布局
+"Default Luminance"	-
+"Deferred Fog"	-
+"Deferred Pass"	-
+"Deferred Shading"	-
+"Delete seamark"	删除航标
+"Delete waypoint"	删除航点
+"Delta Down"	-
+"Delta Left"	-
+"Delta Right"	-
+"Delta Up"	-
+"Delta X"	-
+"Delta Y"	-
+"depth max"	最大深度
+"depth min"	最小深度
+"Destination reached"	已到达目的地
+"Detailed Stats"	-
+"Directional Light"	-
+"Display Bricks"	-
+"Display Cells"	-
+"DNS Name="	-
+"Don't leave"	不离开
+"Don't quit"	不退出
+"Don't unregister"	-
+"Down Arrow"	下箭头
+"Downsample Color"	-
+"Draw Commands"	-
+"Drop anchor"	抛锚
+"Dropdown (Legacy)"	-

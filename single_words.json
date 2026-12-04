@@ -1,0 +1,23 @@
+{
+ "Sky": "天空",
+ "Weather": "天气",
+ "Sea": "海洋",
+ "Cumulus": "积云",
+ "Anchored": "已抛锚",
+ "Moored": "已系泊",
+ "Drifting": "漂流中",
+ "Departed": "已出发",
+ "Teleported": "已传送",
+ "Furled": "已卷起",
+ "Unfurled": "已展开",
+ "Turbulence": "湍流",
+ "Mainsail": "主帆",
+ "Genoa": "热那亚帆",
+ "Gennaker": "不对称球帆",
+ "Jib": "前帆",
+ "Tutorials": "教程",
+ "Level": "等级",
+ "Sailors": "水手",
+ "Teams": "团队",
+ "Events": "赛事"
+}

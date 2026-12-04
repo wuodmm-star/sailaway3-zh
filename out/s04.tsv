@@ -1,0 +1,220 @@
+"Apply below water"	应用于水面以下
+"Double sided"	双面
+"Select .OBJ file"	选择 .OBJ 文件
+"Wind turbine"	风力发电机
+"Visible wreck"	可见沉船
+"Fixed light"	固定灯标
+"Calculate normals"	计算法线
+"Enter speed..."	输入速度...
+"None (360°)..."	无（360°）...
+"No light (empty)..."	无灯（空）...
+"Model name..."	模型名称...
+"Enter degrees..."	输入角度...
+"Add mean waterlevel entry"	添加平均海平面条目
+"Edit [seamarktype]"	编辑[seamarktype]
+"Linehardware name"	索具硬件名称
+"Sail depth"	帆深
+"Not generated yet. No boat will be shown."	尚未生成，不会显示船只。
+"Sail material"	帆布材质
+"Hand over to friend"	转交给好友
+"Check normals"	检查法线
+"LOD 3  (> 1500m.)"	LOD 3（> 1500 米）
+"at 10kn. SPD"	航速 10 节时
+"Apply livery to boat..."	为船只应用涂装...
+"Select hardware for line"	为绳索选择硬件
+"Texture name"	纹理名称
+"For particle effects and floatation behaviour"	用于粒子效果和浮力表现
+"Livery name"	涂装名称
+"Select boat part mesh"	选择船只部件网格
+"Easing to port"	向左舷松放
+"Nr. hulls"	船体数量
+"Add seams"	添加接缝
+"Depth horizontal position"	帆深水平位置
+"Tweak boat behaviour"	微调船只表现
+"Test this"	测试此项
+"Revert to default"	恢复默认
+"Edit shape"	编辑形状
+"Total empty weight"	总空重
+"By clicking the checkbox below, I confirm that I:\n- own or have permission to use all rights needed to publish this item\n- agree to the EULA (see link below)"	勾选下方复选框即表示我确认：\n- 我拥有或已获授权发布此物品所需的全部权利\n- 我同意《最终用户许可协议》（见下方链接）
+"Allow custom deck layout"	允许自定义甲板布局
+"x meshes, x submeshes\nx vertices, x triangles"	-
+"Export UV"	导出 UV
+"LOD 1 (> 100m.)"	LOD 1（> 100 米）
+"No hardware available"	没有可用的硬件
+"Test all"	全部测试
+"Remove livery from boat"	移除船只涂装
+"Pulling down"	向下拉
+"Apply deck layout..."	应用甲板布局...
+"Adjust hull speed barrier"	调整船体极限航速
+"Depth vertical position"	帆深垂直位置
+"Color telltales"	气流线颜色
+"Nr of engines"	引擎数量
+"Select hardware"	选择硬件
+"Solar panel cap. in W"	太阳能板功率（W）
+"LOD 2  (> 400m.)"	LOD 2（> 400 米）
+"Show waterlevel points"	显示水位点
+"Ballast in keel"	龙骨压载
+"Max. mast bend"	最大桅杆弯曲
+"Describe your boat design..."	描述你的船型设计...
+"Conforms to class rules:"	符合船级规则：
+"Upload texture"	上传纹理
+"Select livery"	选择涂装
+"Inspect boat class"	查看船级
+"Include the hull, fixed mast and any other large fixed parts.\nExclude the interior, sails, railings, stays, smaller parts that are invisible at a large distance or any movable parts."	包括船体、固定桅杆及其他大型固定部件。\n不包括内饰、帆、栏杆、支索、远处看不见的小部件以及任何可动部件。
+"Connect to"	连接到
+"Trace hull"	描绘船体
+"Trace deck (walking)"	描绘甲板（行走）
+"For free movement across the boat."	用于在船上自由走动。
+"Select line"	选择绳索
+"Select deck layout"	选择甲板布局
+"Wind gen. cap. in W"	风力发电机功率（W）
+"Select knot"	选择绳结
+"Select boat class"	选择船级
+"BoatPart type"	船只部件类型
+"Boat name..."	船名...
+"No deck layouts found"	未找到甲板布局
+"Always tight"	始终拉紧
+"Suggested price 1234 bbls"	-
+"Last edited by [username]"	最后编辑者：[username]
+"Give away free"	免费赠送
+"Edit boat class"	编辑船级
+"23 kW per engine"	-
+"Material name"	材质名称
+"Boat design name..."	船型设计名称...
+"Performance weight breakdown"	性能权重明细
+"Bend up"	向上弯曲
+"Pin dist.\t"	销轴距离\t
+"Add corners"	添加角点
+"Show as if pulled"	显示为拉紧状态
+"Attach to ..."	连接到...
+"Boat design name"	船型设计名称
+"For particle effects and hydrofoil behaviour"	用于粒子效果和水翼表现
+"No lines yet"	还没有绳索
+"Copy from..."	复制自...
+"x meshes, x submeshes\nx vertices, x triangles.\nTrimlines and sails excluded, fittings included"	-
+"at 20kn. AWS"	视风速 20 节时
+"Affected element"	受影响的元素
+"Adjust drag"	调整阻力
+"LOD 0 (operational boat)"	LOD 0（可操作的船）
+"Btm width"	底部宽度
+"Show only this part"	仅显示此部件
+"Hardware type"	硬件类型
+"Home port..."	母港...
+"Unused hardware"	未使用的硬件
+"Read documentation for more info\nSet price to 99999 if under construction"	更多信息请阅读文档\n如仍在制作中，请将价格设为 99999
+"Mast material"	桅杆材质
+"Visible on screen"	在屏幕上可见
+"Pin radius"	销轴半径
+"Adjust stability"	调整稳性
+"Add rings"	添加环
+"Tweak behaviour"	微调表现
+"Gaff top"	斜桁顶端
+"Check these values thoroughly. They have direct influence on the behaviour and speed of the boat. Small discrepancies are ok."	请仔细核对这些数值，它们会直接影响船的表现和航速。小的偏差没有关系。
+"Trace foils"	描绘水翼
+"Select boat part..."	选择船只部件...
+"No material found"	未找到材质
+"Min weight 12345 kg"	-
+"Desired speed"	期望航速
+"Raw boat. Not used in game."	原始船只，游戏中不使用。
+"Line type"	绳索类型
+"No liveries found"	未找到涂装
+"Hydro gen. cap. in W"	水力发电机功率（W）
+"Trace deck (lines)"	描绘甲板（绳索）
+"Show collider(s)"	显示碰撞体
+"Set price to 99999 if under construction"	如仍在制作中，请将价格设为 99999
+"Revert changes"	撤销修改
+"Remove deck layout\n"	移除甲板布局\n
+"Top width"	顶部宽度
+"Min. total empty weight"	最小总空重
+"Compute polars"	计算极曲线
+"Battery cap. in kWh"	电池容量（kWh）
+"Select boat part"	选择船只部件
+"Knot name"	绳结名称
+"Select texture"	选择纹理
+"Make obsolete in v1.17"	-
+"Take measurements"	测量
+"Adjust sail force"	调整帆力
+"When centered (angle 0°)"	居中时（角度 0°）
+"LOD 4  (> 1500m.)"	LOD 4（> 1500 米）
+"Line name"	绳索名称
+"Only upload models that you created yourself or are licensed for commercial use or are free of copyrights"	只上传你自己制作的、获得商用授权的或无版权的模型
+"Use JPG or PNG images only. Try to make the width and height in pixels a power of 2 (64, 128, 256, 512, 1024).\nKeep your images a small as possible.\nOnly upload images that you created yourself or are licensed for commercial use or are free of copyrights"	只能使用 JPG 或 PNG 图片。宽高像素尽量为 2 的幂（64、128、256、512、1024）。\n图片尽量小。\n只上传你自己制作的、获得商用授权的或无版权的图片
+"Performance weight 99.9"	-
+"Add new texture"	添加新纹理
+"Add new class"	添加新船级
+"Sail designer"	帆设计器
+"Ballast depth"	压载深度
+"Sail lateral height"	帆侧向力高度
+"Overall hull stability"	船体整体稳性
+"Shift lateral point underwater"	移动水下侧向阻力中心
+"Shift lateral point foils"	移动水翼侧向阻力中心
+"Water drag"	水阻力
+"Sail force sideways"	帆侧向力
+"Overall stability"	整体稳性
+"Steering force"	转向力
+"Drag sideways"	侧向阻力
+"Sail force forward"	帆前进力
+"Water force"	水作用力
+"Max acceleration"	最大加速度
+"Counter heel by side foils"	侧水翼抗横倾
+"Wind drag"	风阻
+"Weather helm strength"	上风舵力度
+"When retracted, neutral or centered if applicable"	收起、空挡或居中时（如适用）
+"Projection type..."	投射类型...
+"Light type..."	灯光类型...
+"Light strength"	灯光强度
+"Test underwater growth"	测试水下海生物附着
+"Heel (also affects speed)"	横倾（也会影响航速）
+"<Hardware name>"	-
+"Attached to"	连接于
+"Test wetness"	测试潮湿效果
+"Line runs through:"	绳索穿过：
+"Emit light"	发光
+"Both overlays"	两个叠加层
+"Reduce normal map strength"	降低法线贴图强度
+"Normal map"	法线贴图
+"Tension ratio 1:3"	-
+"Slot 1 opposite direction"	槽位 1 反向
+"Normal map strength"	法线贴图强度
+"Shackle at 2.34, 1.5, 23.4, attached with bowline knot"	-
+"Your boat belongs to a class which means you have to be extra careful to give it a realistic speed and behavior. Too fast boats may be excluded from the class and the results of individual players in races or challenges can be rendered invalid."	你的船属于某个船级，因此要格外注意让它的航速和表现符合实际。过快的船可能会被移出该船级，玩家在比赛或挑战中的成绩也可能被判无效。
+"Sharp projection edges"	锐利投射边缘
+"Current weatherhelm 0"	-
+"Accent color"	强调色
+"Try to make your boat behave as natural as possible. Don't be tempted to increase the speed just to make a fast boat. Ultimately, boats are valued by their quality and realism, not by their exaggerations."	尽量让你的船表现自然。不要为了造快船而刻意提高航速。说到底，船的价值在于品质和真实感，而不是夸张。
+"When wet"	潮湿时
+"Overlay 1"	叠加层 1
+"Overlay 2"	叠加层 2
+"Slot 1"	槽位 1
+"Ambient occlusion"	环境光遮蔽
+"Line color"	绳索颜色
+"(only use if really needed)"	（仅在确实需要时使用）
+"Measured length 12.25m"	-
+"Embed in deck collider (lines)"	嵌入甲板碰撞体（绳索）
+"Mirror SB side"	镜像右舷
+"Use transparent rendering"	使用透明渲染
+"Embed in deck collider (walking)"	嵌入甲板碰撞体（行走）
+"Test lights"	测试灯光
+"Simulate full sail efficiency"	模拟满帆效率
+"Reef 2"	第二道缩帆
+"Reef 3"	第三道缩帆
+"Reef 1"	第一道缩帆
+"When fully extended or steering to right"	完全伸出或向右转舵时
+"All hardware"	全部硬件
+"Suggested price"	建议售价
+"Enter class name..."	输入船级名称...
+"Or custom name (non-translating)..."	或自定义名称（不翻译）...
+"Enter name..."	输入名称...
+"No hardware available to attach to"	没有可连接的硬件
+"Add paragraph"	添加段落
+"Start route [voyage]"	开始航线 [voyage]
+"Title + first text of the item"	-
+"Teleport to [coordinates]"	传送到 [coordinates]
+"Click to view in browser..."	点击在浏览器中查看...
+"by Richard Knol"	-
+"News articles"	新闻文章
+"From [from] to [to]"	从 [from] 到 [to]
+"Teleport to [coords]"	传送到 [coords]
+"Title of the item"	-
+"Say something about this route..."	说说这条航线...
+"Say something about this URL..."	说说这个链接...

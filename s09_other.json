@@ -1,0 +1,20 @@
+{
+"ChatUICtrl": {
+ "Crew": "船员", "Shout": "喊话", "Sail event": "赛事", "Private msg.": "私信",
+ "Team": "团队", "Club": "俱乐部", "System wide": "全服"
+},
+"BoatSpeedTool": {
+ "Pressure foils": "水翼压力", "Pressure force keel": "龙骨压力", "Side drag hull": "船体侧向阻力",
+ "Side drag keel": "龙骨侧向阻力", "Wind drag hull": "船体风阻", "Sail force": "帆力", "Sail Force": "帆力",
+ "Wind drag": "风阻", "Hull friction": "船体摩擦", "Water drag foils": "水翼水阻", "Water drag rudder": "舵水阻",
+ "Water drag keel": "龙骨水阻", "Water drag hull": "船体水阻", "Hull speed barrier": "船体速度极限",
+ "Lift foils": "水翼升力", "Lift hull": "船体升力"
+},
+"ARObjectOfInterest": {
+ "One World Trade Center\nHeight 541m": "世界贸易中心一号楼\n高 541 米",
+ "Transamerica Pyramid\nHeight 260m": "泛美金字塔\n高 260 米",
+ "Sultan Mehmed the \nConqueror Bridge": "法提赫苏丹\n穆罕默德大桥",
+ "Opera House": "歌剧院", "Golden Gate Bridge": "金门大桥", "Statue of Liberty": "自由女神像"
+},
+"ARLabelWaypoint": { "Waypoint": "航点", "Next waypoint": "下一个航点" }
+}

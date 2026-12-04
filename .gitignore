@@ -1,0 +1,13 @@
+# 游戏原始文件备份（有版权、体积大），不入库
+backup/
+# 测试截图和日志（含账号信息）
+shots/
+*.log
+__pycache__/
+# 从游戏文件里提取的原始字符串（可用 dump_literals.py / scan_identifiers.py 重新生成）
+literals.json
+identifiers.json
+batches/
+docs/*.en.txt
+dump_*.json
+scan_other.json

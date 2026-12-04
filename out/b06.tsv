@@ -1,0 +1,250 @@
+"TMP Handle Visible Character"	-
+"TMP Parse Markup Text"	-
+"TMP Save Page Info"	-
+"TMP Save Processing States"	-
+"TMP Save Text Extent"	-
+"Too many open files"	-
+"Touch history not initialized"	-
+"Touch Touch Delta Down"	-
+"Touch Touch Delta Left"	-
+"Touch Touch Delta Right"	-
+"Touch Touch Delta Up"	-
+"Touch Touch Delta X"	-
+"Touch Touch Delta Y"	-
+"Touch Touch Position X"	-
+"Touch Touch Position Y"	-
+"Touch Touch Radius X"	-
+"Touch Touch Radius Y"	-
+"TTD Time to destination"	TTD 到达目的地时间
+"TTW Time to waypoint"	TTW 到达航点时间
+"Turn the engine off"	关闭引擎
+"TWA True wind angle"	TWA 真风角
+"TWS True wind speed"	TWS 真风速
+"UI Toolkit Draw Stats"	-
+"UIListbox preventing empty selection"	-
+"Unsupported command name '"	-
+"Unsupported texture slot count."	-
+"Update Authoring - Change"	-
+"Upgrading sprite asset ["	-
+"Value is not created."	-
+"Visualizes input motion vectors"	-
+"Visualizes reprojected frame difference"	-
+"wellknown object mode '"	-
+"wet area tilting fwd"	前倾时湿面积
+"wet area under heel"	横倾时湿面积
+"WndAdd tidal current entry"	-
+"WPTlat Latitude next waypoint"	WPTlat 下一个航点纬度
+"WPTlon Longitude next waypoint"	WPTlon 下一个航点经度
+"You started too early!"	你抢航了！
+"You're diving too deep"	你潜得太深了
+"Your battery is empty"	电池电量耗尽
+"Adjusting conditions is not allowed"	不允许调整天气条件
+"Already bound to an IEditorPlayerConnection"	-
+"An action map called '"	-
+"ArgIterator does not support Equals."	-
+"Attempted to divide by zero."	-
+"AWAd Deviation from average AWA"	AWAd 与平均视风角的偏差
+"Awaitable is in detached state"	-
+"AWDd Deviation from average AWD"	AWDd 与平均视风向的偏差
+"AWSd Deviation from average AWS"	AWSd 与平均视风速的偏差
+"Baked data for scenario '"	-
+"because camera has post-processing disabled."	-
+"Binding accessor is not valid"	-
+"BindingSyntax accessor is not valid"	-
+"Blit Lens Flare Screen Space"	-
+"Blit Pass Utility w. Material"	-
+"BTS Bearing to starting point"	BTS 起点方位
+"BTW Bearing to next waypoint"	BTW 下一个航点方位
+"Cam moves again (timed out)"	镜头恢复移动（超时）
+"Check in closes in [d_h_m_s]"	签到将在 [d_h_m_s] 后截止
+"Clear Render Targets At Creation"	-
+"Clear Render Targets When Freed"	-
+"Click and drag to rotate"	点击并拖动以旋转
+"Click the icons to edit"	点击图标进行编辑
+"CLN Clino meter, heel angle"	CLN 倾斜仪，横倾角
+"Clove hitch + half hitch"	丁香结 + 半结
+"Code supposed to be unreachable"	-
+"ColorMaskTextureToShadingRateImageDispatch: VRS is not initialized."	-
+"Create a commercial boat design"	创建商用船型设计
+"Create a commercial deck layout"	创建商用甲板布局
+"Create a port or lighthouse"	创建港口或灯塔
+"DefaultDimensionForChannel called for bad channel"	-
+"Derived classes must implement it"	-
+"Description must not be empty"	描述不能为空
+"Device has no associated layout"	-
+"Device has not been added"	-
+"Distance sailed since logbook start"	航海日志开始以来的航行距离
+"Don't forget to check in"	别忘了签到
+"DTS Distance to starting point"	DTS 距起点距离
+"DTW Distance to next waypoint"	DTW 距下一个航点距离
+"Empty platform user account handle"	-
+"Era value was not valid."	-
+"Event is being dispatched recursively."	-
+"Extended feature flags are incompatible"	-
+"Feature requires a process identifier."	-
+"FOLamn Foil angle of attack"	FOLamn 水翼攻角
+"Go back to your boat"	回到你的船
+"higher level HeightMap not loaded"	-
+"Ignoring textureless sprite named \""	-
+"Input System not yet initialized"	-
+"INTERNAL ERROR: should not happen."	-
+"IPanelChangeReceiver suscribed to panel '"	-
+"Key already in the list"	-
+"Lens Flare Data Driven Pass"	-
+"LocalDataStoreSlot storage has been freed."	-
+"Lower or furl sails first"	请先降帆或卷帆
+"Max. nr. of sailors reached"	已达到最大水手数
+"Memory stream is not expandable."	-
+"MemSwap memory blocks are overlapped."	-
+"New memberships are accepted automatically"	自动接受新成员
+"No Boat component set. Disabling"	-
+"No BoatPart component found. Disabling"	-
+"No SeaInteractions object found. Disabling"	-
+"No such host is known"	-
+"Non negative number is required."	-
+"Not a valid Win32 FileTime."	-
+"nowrap | wrap | wrap-reverse"	-
+"Off-line CRL Signing, CRL Signing"	-
+"Offline sailing is not allowed"	不允许离线航行
+"Only integer can be converted"	-
+"Organize a race or event"	组织比赛或赛事
+"Out of food or water"	食物或淡水耗尽
+"Please enter a valid email"	请输入有效的邮箱地址
+"Polar (Estimated for design values)"	极曲线（按设计值估算）
+"Postprocessing Final FSR Scale Pass"	-
+"Project from above and below"	从上下投射
+"Project from front and back"	从前后投射
+"Project from starboard and port"	从左右舷投射
+"Reached max OSM nodes, capping"	-
+"Reading int straddling int boundary"	-
+"Record is no longer valid"	-
+"Safe handle has been closed"	-
+"Sequence contains no matching element"	-
+"Set Motion Vector Global Matrices"	-
+"ShadingRateImageToColorMaskTextureBlit: VRS is not initialized."	-
+"SOGd Deviation from average SOG"	SOGd 与平均对地航速的偏差
+"Sorry, this account is blocked"	抱歉，此账号已被封禁
+"SPDd Deviation from average SPD"	SPDd 与平均航速的偏差
+"Specified cast is not valid."	-
+"start | middle | end"	-
+"Steam Overlay has been activated"	-
+"Steam Overlay has been closed"	-
+"stretch-to-fill | scale-and-crop | scale-to-fit"	-
+"Style Value can't be animated"	-
+"Support resources are not valid."	-
+"The current is too strong"	水流太强
+"The form is not complete"	表单未填写完整
+"The GPS is switched on."	GPS 已打开。
+"The InputEventPtr is not valid."	-
+"The operation has timed out."	-
+"The pass merging is disabled."	-
+"The scene is not loaded."	-
+"The socket is not connected"	-
+"The tutorial has been copied"	教程已复制
+"The water is too shallow"	水太浅
+"There is not enough wind"	风力不足
+"This isn't a 64bits machine."	-
+"Time out loading base scene"	加载基础场景超时
+"TMP GenerateText - Phase I"	-
+"TMP GenerateText - Phase II"	-
+"TMP GenerateText - Phase III"	-
+"TMP Handle Horizontal Line Breaking"	-
+"TMP Handle Vertical Line Breaking"	-
+"Too many symbolic links encountered"	-
+"Touch Touch Start Position X"	-
+"Touch Touch Start Position Y"	-
+"TWAd Deviation from average TWA"	TWAd 与平均真风角的偏差
+"TWD = True wind direction"	TWD = 真风向
+"TWDd Deviation from average TWD"	TWDd 与平均真风向的偏差
+"TwoPaneSplitView needs exactly 2 children."	-
+"TWSd Deviation from average TWS"	TWSd 与平均真风速的偏差
+"Unable to find style '"	-
+"Update every second with average"	每秒用平均值更新
+"Use Light's Shadow Layer Mask"	-
+"User pairing already in progress"	-
+"Valid XML name is expected."	-
+"visible | hidden | scroll"	-
+"while already selecting an object."	-
+"Writing int straddling int boundary"	-
+"You are not the owner"	你不是所有者
+"You are now the helmsman"	你现在是舵手
+"You ran out of fuel"	燃油耗尽
+"Adaptive Performance is disabled via Settings."	-
+"Attempt to write to protected GeoCoord"	-
+"Attempted to access a non-existing field."	-
+"Attempted to access an unloaded AppDomain."	-
+"Attempted to perform an unauthorized operation."	-
+"Attempting to deserialize an empty stream."	-
+"Boat has been teleported to 0,0"	船已被传送到 0,0
+"Boat stopped sailing when it capsized"	船倾覆后停止了航行
+"Calling Release without calling New first."	-
+"Collection is of a fixed size"	-
+"Collection was of a fixed size."	-
+"Connection broken, keep-alive detected a problem"	-
+"Copy this boat to a new"	将这艘船复制为新的
+"Custom target color for albedo validation."	-
+"ddd, dd MMM yyyy HH':'mm':'ss 'GMT'"	-
+"Derived classes must provide an implementation."	-
+"Do not use RemotingSurrogateSelector when deserializating"	-
+"Do you want to check in"	要签到吗
+"Do you want to switch boats?"	要切换船只吗？
+"Double-precision FMA not emulated in C#"	-
+"DPTwl Depth from waterline to bottom"	DPTwl 水线至海底深度
+"Entry already has a texture assigned."	-
+"Event is used but not stopped."	-
+"External component has thrown an exception."	-
+"File needs at least 2 lines"	文件至少需要 2 行
+"FOLsta Foil stern angle of attack"	FOLsta 尾水翼攻角
+"Forward+ jobs have not completed yet."	-
+"Given history record is not valid"	-
+"Hierarchy reference has not been set."	-
+"Insufficient memory to initialize reliable pipeline."	-
+"JsonUtility.ToJson does not support engine types."	-
+"Letter Falls Outside Bounds of Texture"	-
+"Make a suggestion for other sailors"	为其他水手推荐
+"Material List has already been cleared."	-
+"Max Full Frame Tone Map Luminance"	-
+"Max resolution is 256 x 256"	最大分辨率为 256 x 256
+"Max resolution is 5120 x 2880"	最大分辨率为 5120 x 2880
+"Must provide at least one rank."	-
+"No binding composite with name '"	-
+"No boat or boat design specified"	未指定船只或船型设计
+"No material or colorPresets are set"	-
+"No texture data provided to LoadRawTextureData"	-
+"No value exists with that name."	-
+"Not for team or club boats"	不适用于团队或俱乐部船只
+"Number Of Cells Blended Per Frame"	-
+"Object contains non-primitive or non-blittable data."	-
+"Object does not match target type."	-
+"Only one XR display is supported!"	-
+"Operation on non-blocking socket would block"	-
+"Part count must not exceed byte.MaxValue="	-
+"Polar (Based on all boat performances)"	极曲线（基于所有船只的表现）
+"Polar (Based on this boat's performance)"	极曲线（基于这艘船的表现）
+"Primary Touch Primary Touch Delta Down"	-
+"Primary Touch Primary Touch Delta Left"	-
+"Primary Touch Primary Touch Delta Right"	-
+"Primary Touch Primary Touch Delta Up"	-
+"Primary Touch Primary Touch Delta X"	-
+"Primary Touch Primary Touch Delta Y"	-
+"Primary Touch Primary Touch Position X"	-
+"Primary Touch Primary Touch Position Y"	-
+"Primary Touch Primary Touch Radius X"	-
+"Primary Touch Primary Touch Radius Y"	-
+"Remove this person from the team?"	要将此人移出团队吗？
+"Requested registry access is not allowed."	-
+"Retractable hydrofoil on the left side."	左侧可收放水翼。
+"Retractable hydrofoil on the right side."	右侧可收放水翼。
+"Sensitivity {G=No motion match, R=Responsive, B=Luma}"	-
+"Server is closing, forced to disconnect"	服务器正在关闭，连接被强制断开
+"Set as image for my boat"	设为我的船的图片
+"Shows input depth in log scale"	-
+"Sky: The colorramp is not readable"	-
+"Sorry, your free license has expired"	抱歉，你的免费许可证已过期
+"Specify a list of supported pipeline."	-
+"SteamIPAddress_t: Unexpected byte length for Ipv4."	-
+"stub is not used in Mono"	-
+"Successfully connected to the multiplayer server"	已成功连接到多人服务器
+"Successfully reconnected to the multiplayer server"	已成功重新连接到多人服务器
+"Switch to full manual sail mode"	切换到全手动航行模式
+"Switch to manual sailing mode first"	请先切换到手动航行模式

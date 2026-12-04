@@ -1,0 +1,250 @@
+"Spread the word"	帮忙宣传
+"SSL Client Authentication"	-
+"SSL Server Authentication"	-
+"standard | advanced"	-
+"Start a team"	创建团队
+"Steer to port"	向左转舵
+"Steer to starboard"	向右转舵
+"STP Intermediate Color"	-
+"STP Intermediate Convergence"	-
+"STP Intermediate Weights"	-
+"Subject Alternative Name"	-
+"Subject Key Identifier"	-
+"Subsystem not initialized."	-
+"Sunroof or sprayhood"	遮阳篷或防浪篷
+"Switch GPS off"	关闭 GPS
+"Template Not Found"	-
+"The finish line"	终点线
+"The start line"	起航线
+"Tiller extension central"	中舵柄延长杆
+"Tiller extension left"	左舵柄延长杆
+"Tiller extension right"	右舵柄延长杆
+"TMP Layout Text"	-
+"TMP Parse Text"	-
+"Toggle deck lights"	开关甲板灯
+"Toggle navigation lights"	开关航行灯
+"Too many )'s."	-
+"Too many users"	-
+"Touch Indirect Touch?"	-
+"Touch Start Position"	-
+"Touch Start Time"	-
+"Touch Tap Count"	-
+"Touch Touch Contact?"	-
+"Touch Touch ID"	-
+"Touch Touch Phase"	-
+"Tracing deck shape..."	正在描绘甲板形状...
+"Tracing foil shape..."	正在描绘水翼形状...
+"Tracing hull shape..."	正在描绘船体形状...
+"TWAa Average TWA"	TWAa 平均真风角
+"TWDa Average TWD"	TWDa 平均真风向
+"TWSa Average TWS"	TWSa 平均真风速
+"Undefined length encoding."	-
+"Unrecognized control character."	-
+"Unsupported dropPosition value"	-
+"Unterminated (?#...) comment."	-
+"Untie mooring lines"	解开系泊缆
+"Update Camera Resolution"	-
+"UTC hours 0-23"	UTC 小时 0-23
+"Value not initialized"	-
+"Value Range Max"	-
+"Value Range Min"	-
+"VFX Process Camera"	-
+"visible | hidden"	-
+"Visualize pixel sensitivities"	-
+"WBLpt Waterballast port"	WBLpt 左舷水压载
+"WBLsb Waterballast starboard"	WBLsb 右舷水压载
+"White Acrylic Paint"	白色丙烯漆
+"Whitespace is expected."	-
+"wind drag ratio"	风阻比
+"Winsock not initialised"	-
+"WndAdjust moored position"	-
+"WndSail event mini"	-
+"XR Depth Copy"	-
+"XR Mirror View"	-
+"XR Motion Pass"	-
+"XR Occlusion Mesh"	-
+"XR Visible Mesh"	-
+"You ran aground!"	你搁浅了！
+"A task was canceled."	-
+"Accessor is not valid"	-
+"AdaptivePerformanceScalerEfficiencyTracker is already running"	-
+"Address already in use"	-
+"All sails are stored"	所有帆都已收起
+"Already contains this column"	-
+"Already contains this description"	-
+"Auto Performance Mode Control"	-
+"AWA Apparent wind angle"	AWA 视风角
+"AWD Apparent wind direction"	AWD 视风向
+"AWS Apparent wind speed"	AWS 视风速
+"Blit Bloom Mipmaps (Dual)"	-
+"Blit Bloom Mipmaps (Kawase)"	-
+"Blit Color Full Screen"	-
+"Blit Screen Space Shadows"	-
+"BoatDesignClicked Empty slot clicked"	-
+"BTD Bearing to destination"	BTD 目的地方位
+"Cam held in place"	镜头已固定
+"CameraCtrl: No Gps found"	-
+"Carry food and water"	携带食物和淡水
+"Changes will be discarded"	修改将被丢弃
+"Check in is closed"	签到已截止
+"Click arrow to select"	点击箭头选择
+"Click here to update"	点击这里更新
+"Click here to upgrade"	点击这里升级
+"COG Course over ground"	COG 对地航向
+"Connection reset by peer"	-
+"Converting PrimitiveValue to DateTime"	-
+"Copy Color Full Screen"	-
+"Copy Color Raw History"	-
+"Copy Depth Raw History"	-
+"Couldn't access random source."	-
+"Create a boat design"	创建船型设计
+"Create a commercial livery"	创建商用涂装
+"Create a deck layout"	创建甲板布局
+"Current rudder angle 0"	-
+"dddd, dd MMMM yyyy"	-
+"Deferred Clustered Lights (Lit)"	-
+"Deferred Clustered Lights (SimpleLit)"	-
+"Deferred Directional Light (Lit)"	-
+"Deferred Directional Light (SimpleLit)"	-
+"Deferred Punctual Light (Lit)"	-
+"Deferred Punctual Light (SimpleLit)"	-
+"Delete this boat class"	删除此船级
+"Delete this ship design"	删除此船舶设计
+"Destination is too short."	-
+"Device does not exist"	-
+"DPT Depth under sensor"	DPT 传感器下水深
+"Draw Decal Forward Emissive"	-
+"Draw Decal Screen Space"	-
+"Draw Opaques Forward Only"	-
+"Draw XR Occlusion Mesh"	-
+"DTD Distance to destination"	DTD 距目的地距离
+"Due time too large"	-
+"For club boats only"	仅限俱乐部船只
+"For team boats only"	仅限团队船只
+"fps, reducing screen resolution"	fps，正在降低屏幕分辨率
+"Free slot for boat"	空闲船位
+"Go to my position"	前往我的位置
+"Group has no buttons."	-
+"Handle is not initialized."	-
+"Handle is not pinned."	-
+"HDR Mode Change Requested"	-
+"Heavy rain and snow"	大雨雪
+"IGNpt Port engine started"	IGNpt 左引擎已启动
+"IGNsb Starboard engine started"	IGNsb 右引擎已启动
+"impossible to convert value"	-
+"Invariant Language (Invariant Country)"	-
+"Larger than collection size."	-
+"Lens Flare Compute Occlusion"	-
+"LensFlareScreenSpace Write to BloomTexture"	-
+"Light rain or snow"	小雨或小雪
+"LineHardwarePivot.posForLineLength: trfBoat not set"	-
+"list1 == list2 ok"	-
+"Loaded Cells Per Frame"	-
+"Local time hours 0-23"	当地时间小时 0-23
+"Max Tone Map Luminance"	-
+"Max. beam over all"	最大总船宽
+"Max. length over all"	最大总长
+"Max. nr. of hulls"	最大船体数
+"Max. sail area downwind"	最大顺风帆面积
+"Max. sail area upwind"	最大迎风帆面积
+"Maximum code length exceeded"	-
+"memory is not initialized"	-
+"Mild rain and snow"	中雨雪
+"Min Tone Map Luminance"	-
+"Min. nr. of hulls"	最小船体数
+"minimal 8 characters long"	至少 8 个字符
+"My boats and more"	我的船只及更多
+"Name can't be empty"	名称不能为空
+"Network subsystem is down"	-
+"Next control in list"	列表中的下一个控件
+"no boat design loaded"	未加载船型设计
+"No Boat set. Disabling"	-
+"No Era was supplied."	-
+"No instrument displays found"	未找到仪表显示屏
+"No operation in progress"	-
+"No route to host"	-
+"No seaIndentMap found, disabling"	-
+"No valid payload provided"	-
+"No XR device loaded"	-
+"Not a AudioClip returned"	-
+"Not a Bool value"	-
+"Not a color value"	-
+"Not a numerical value"	不是数值
+"Not a string value"	-
+"Not a vector4 value"	-
+"Nothing active to control"	当前没有可操控的对象
+"OBJ data is empty"	OBJ 数据为空
+"Object is not synchronized"	-
+"Object must implement IConvertible."	-
+"Offline sailing is allowed"	允许离线航行
+"On Record Render Graph"	-
+"On Tile Post Processing"	-
+"Oops, something went wrong"	哎呀，出了点问题
+"Open for all boats"	对所有船只开放
+"Operation already in progress"	-
+"Please enter your password"	请输入密码
+"POSlat Latitude current position"	POSlat 当前位置纬度
+"POSlon Longitude current position"	POSlon 当前位置经度
+"Postprocessing Final Blit Pass"	-
+"Postprocessing Final Setup Pass"	-
+"Prepare Cross Fade Stencil"	-
+"Press [HotKey] to exit"	按 [HotKey] 退出
+"Previous control in list"	列表中的上一个控件
+"Primary Touch Indirect Touch?"	-
+"Primary Touch Start Position"	-
+"Primary Touch Start Time"	-
+"Primary Touch Tap Count"	-
+"Primary Touch Touch Contact?"	-
+"Primary Touch Touch ID"	-
+"Primary Touch Touch Phase"	-
+"Quantifier {x,y} following nothing."	-
+"RDRe Effective rudder angle"	RDRe 有效舵角
+"Recording polar speed data"	正在记录极曲线航速数据
+"Reversible Tonemapped Input Color"	-
+"RPMpt Port engine RPM"	RPMpt 左引擎转速
+"RPMsb Starboard engine RPM"	RPMsb 右引擎转速
+"Select a boat design"	选择船型设计
+"Sequence contains no elements"	-
+"Server closed the connection"	服务器关闭了连接
+"Server for uri '"	-
+"Server returned incorrect data"	服务器返回了错误数据
+"Set as next waypoint"	设为下一个航点
+"ShadingRateImageToColorMaskTexture: VRS not initialized."	-
+"Shaped Absolute Input Motion"	-
+"Should not be reached"	-
+"SOG Speed over ground"	SOG 对地航速
+"SPD Speed through water"	SPD 对水航速
+"Stale NFS file handle"	-
+"Start a sailing club"	创建帆船俱乐部
+"Start collecting speed data"	开始收集航速数据
+"Start from my starttime"	从我的开始时间起算
+"Steam Login timed out"	Steam 登录超时
+"Stop collecting speed data"	停止收集航速数据
+"STP Depth & Motion"	-
+"STRlat Latitude starting point"	STRlat 起点纬度
+"STRlon Longitude starting point"	STRlon 起点经度
+"STTbk Stay tenstion backstay"	STTbk 后支索张力
+"STTsd Stay tension sides"	STTsd 侧支索张力
+"Switch GPS back on"	重新打开 GPS
+"SWK Swing keel angle"	SWK 摆动龙骨角度
+"Tacking: Follow center line"	迎风折线航行：沿中线
+"Tags are not sorted"	-
+"Temporal Anti-aliasing Copy History"	-
+"Texture is not readable"	纹理不可读取
+"The bubbles are transferred"	泡泡已转账
+"The collection is read-only."	-
+"The LinkedList is empty."	-
+"The operation was canceled."	-
+"The waves are overruled"	波浪已改为手动设置
+"There are unsaved changes"	有未保存的修改
+"This boat has foils"	这艘船装有水翼
+"THRpt Port engine throttle"	THRpt 左引擎油门
+"THRsb Starboard engine throttle"	THRsb 右引擎油门
+"Thumbnail is not readable"	缩略图不可读取
+"Time out loading boat"	加载船只超时
+"TMP Calculate Vertices Position"	-
+"TMP Compute Character Advance"	-
+"TMP Compute Text Metrics"	-
+"TMP Handle Carriage Return"	-
+"TMP Handle GPOS Features"	-
+"TMP Handle Line Termination"	-

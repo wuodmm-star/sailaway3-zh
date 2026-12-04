@@ -1,0 +1,250 @@
+"Delete this model?"	删除此模型？
+"Delete this route"	删除此航线
+"Delete this row"	删除此行
+"Delete this texture"	删除此纹理
+"Delete this tutorial"	删除此教程
+"Deploy sea anchor"	放出海锚
+"DESlat Latitude destination"	DESlat 目的地纬度
+"DESlon Longitude destination"	DESlon 目的地经度
+"Destination address required"	-
+"Directory not empty"	-
+"Disable Mip Caching"	-
+"Disable Pass Culling"	-
+"Disable Pass Merging"	-
+"Disconnecting from server"	正在断开服务器连接
+"Display Color Gamut"	-
+"Display Culling Stats"	-
+"Display Status Codes"	-
+"Display Subdivision bricks."	-
+"Distance sailed total"	累计航行距离
+"Donation to Sailaway"	捐赠给 Sailaway
+"drag coefficient hull"	船体阻力系数
+"Draw Depth Only"	-
+"Dry Clay Soil"	干黏土
+"Empty render pass"	-
+"Engine left +"	左引擎 +
+"Engine right +"	右引擎 +
+"Engine right -"	右引擎 -
+"Enhanced Key Usage"	-
+"Event improperly released."	-
+"Expected control '"	-
+"Expected {0xdddddddd, etc}."	-
+"Extended Key Usage"	-
+"File is empty"	文件为空
+"FileName is empty"	-
+"Finish this tutorial"	完成此教程
+"flat bottom area"	平底面积
+"foil width (l)"	左水翼宽度
+"foil width (r)"	右水翼宽度
+"For clubmembers only"	仅限俱乐部成员
+"Frame Rate (FPS)"	帧率（FPS）
+"GetStartLineTeleportLocation: no route"	-
+"Go to Section..."	-
+"GPS related values"	GPS 相关数值
+"Handle Slide Area"	-
+"has a node"	-
+"HDGm Heading magnetic"	HDGm 磁航向
+"HDGt Heading GPS"	HDGt GPS 航向
+"HDR Output Active"	-
+"HDR Output Available"	-
+"Help with translating"	帮助翻译
+"Hide empty scopes"	-
+"Hierarchy was modified."	-
+"HierarchyFlattened was modified."	-
+"HierarchyViewModel was modified."	-
+"High res. screenshot"	高分辨率截图
+"Host is down"	-
+"Hull speed barrier"	船体极限航速
+"Improve the map"	改进地图
+"in a window"	窗口模式
+"In pass '"	-
+"Incorrect symbol length"	-
+"Information Not Available"	-
+"Insufficient hexadecimal digits."	-
+"International Monetary Fund"	-
+"Iterated beyond end"	-
+"Leave the event"	退出赛事
+"Left rudder connector"	左舵连接件
+"Left stick back"	左摇杆向后
+"Left stick forward"	左摇杆向前
+"Left stick left"	左摇杆向左
+"Left stick pressed"	按下左摇杆
+"Left stick right"	左摇杆向右
+"length over all"	总长
+"lift coefficient hull"	船体升力系数
+"Line too long"	-
+"linear | <timing-function>"	-
+"LineBreaking Following Characters"	-
+"LineBreaking Leading Characters"	-
+"List is empty"	-
+"Local time minutes"	当地时间分钟
+"Log Frame Information"	-
+"Log Input Depth"	-
+"long item support"	-
+"Look at sail"	看向帆
+"m. deep water"	米深水
+"Main gaff sail"	主斜桁帆
+"Main gaff topsail"	主斜桁顶帆
+"Make full member"	设为正式成员
+"Material Texture Slot"	-
+"Material Validation Mode"	-
+"Max Overdraw Count"	-
+"Max Subdivisions Displayed"	-
+"Max. ballast weight"	最大压载重量
+"Max. beam hull"	最大船体宽度
+"Max. beam waterline"	最大水线宽度
+"Max. length hull"	最大船体长度
+"Max. length waterline"	最大水线长度
+"Max. total height"	最大总高度
+"Maximum cell streaming"	-
+"Message too long"	消息过长
+"Mileage per boat"	每艘船的航程
+"Min Subdivisions Displayed"	-
+"Mizzen gaff sail"	后桅斜桁帆
+"Mizzen gaff topsail"	后桅斜桁顶帆
+"Move course mark"	移动航线标
+"My boat designs"	我的船型设计
+"My Boats 1"	我的船只 1
+"My Boats 2"	我的船只 2
+"My Boats 3"	我的船只 3
+"My Boats 4"	我的船只 4
+"My Boats 5"	我的船只 5
+"My Boats 6"	我的船只 6
+"My Boats 7"	我的船只 7
+"My Boats 8"	我的船只 8
+"My deck layouts"	我的甲板布局
+"Netscape Cert Type"	-
+"Network is unreachable"	网络不可达
+"Neutral region info"	-
+"New boat design"	新建船型设计
+"New control scheme"	-
+"niet zo veel"	-
+"no _totalMass found"	-
+"No AR view"	无 AR 视图
+"no boat class"	无船级
+"No clip received"	-
+"No foils allowed"	不允许水翼
+"No logbook found"	未找到航海日志
+"No more elements"	-
+"No more events"	没有更多赛事
+"No more files"	-
+"No sail raised"	未升帆
+"No Steam authorization"	没有 Steam 授权
+"No texture found"	未找到纹理
+"No top object."	-
+"Non-GPS related values"	非 GPS 相关数值
+"Non-negative number required."	-
+"none | <filter-function>+"	-
+"none | <number>{1,3}"	-
+"Not a tty."	-
+"Not enough )'s."	-
+"not logged in"	未登录
+"Not same device"	-
+"Object is remote"	-
+"Occluder Context Stats"	-
+"Occlusion Context Stats"	-
+"Occlusion Culling Events"	-
+"Oh wat mooi"	-
+"One moment please..."	请稍等...
+"Online sailing only"	仅限在线航行
+"Online sailors only"	仅限在线水手
+"OnMeshLoaded Destroy prevMesh"	-
+"Operation in progress"	-
+"Order on length"	按长度排序
+"Order on popularity"	按热度排序
+"Organize sail events"	组织航海赛事
+"Out of memory"	-
+"Paper White Nits"	-
+"Passes are merged."	-
+"Per View Stats"	-
+"Performance level CPU="	-
+"Period too large"	-
+"Pixel Range Settings"	-
+"Pixel Validation Mode"	-
+"PKCS 7 Data"	-
+"Positive number required."	-
+"Primary Touch Delta"	-
+"Primary Touch Position"	-
+"Primary Touch Pressure"	-
+"Primary Touch Radius"	-
+"Primary Touch Tap"	-
+"Probe Shading Mode"	-
+"Process Binding Requests"	-
+"Process Data Sources"	-
+"Project all around"	四周投射
+"Project from above"	从上方投射
+"Project from back"	从后方投射
+"Project from below"	从下方投射
+"Project from front"	从前方投射
+"Project from port"	从左舷投射
+"Project from starboard"	从右舷投射
+"Provider template '"	-
+"Purchased boat designs"	已购船型设计
+"Purchased deck layouts"	已购甲板布局
+"Railing and stays"	栏杆和支索
+"Rain and snow"	雨雪
+"RDR Rudder angle"	RDR 舵角
+"Red Clay Tile"	红陶瓦
+"relative | absolute"	-
+"Release all sheets"	松开所有帆脚索
+"Remove from boat"	从船上移除
+"Render Deferred Lighting"	-
+"Resize To Fit"	-
+"resolve destination host"	-
+"ResourceReader is closed."	-
+"Revert to defaults?"	恢复默认值？
+"Right rudder connector"	右舵连接件
+"Right stick back"	右摇杆向后
+"Right stick forward"	右摇杆向前
+"Right stick left"	右摇杆向左
+"Right stick pressed"	按下右摇杆
+"Right stick right"	右摇杆向右
+"Rock and Coral"	岩石和珊瑚
+"Rudder pivot central"	中舵枢轴
+"Rudder pivot left"	左舵枢轴
+"Rudder pivot right"	右舵枢轴
+"rudder t-foil length"	舵 T 形水翼长度
+"sail area downwind"	顺风帆面积
+"sail area upwind"	迎风帆面积
+"Sail event report"	航海赛事报告
+"Sailaway support needed"	需要联系 Sailaway 客服
+"Sailing club fee"	帆船俱乐部会费
+"Sailing team fee"	航海团队费用
+"Save to disk"	保存到磁盘
+"SaveInstrument insert value"	-
+"SaveInstrument insert valueset"	-
+"Scenario Blend Target"	-
+"Scenario Blending Factor"	-
+"sdf | bitmap"	-
+"Sea popup menu"	海面弹出菜单
+"sec. to start"	秒后开始
+"Select a club..."	选择俱乐部...
+"Select a sailor..."	选择水手...
+"Select a team..."	选择团队...
+"Select an event..."	选择赛事...
+"Self through loop"	绳头穿环
+"SendBoatPosition not connected"	-
+"Set Editor Target"	-
+"Set Global Texture"	-
+"Set waypoint name"	设置航点名称
+"Set waypoint passed"	设为已通过航点
+"Setup Additional Shadows"	-
+"Setup Camera Properties"	-
+"Setup Deferred lights"	-
+"Setup Forward Lights"	-
+"Setup Light Constants"	-
+"Setup PostFX passes"	-
+"Share in gallery"	分享到图库
+"Shared UI Mesh"	-
+"Should Update Binding"	-
+"Side foils present"	装有侧水翼
+"Size Per Subview"	-
+"Sky popup menu"	天空弹出菜单
+"sliced | tiled"	-
+"SMAA Blend weights"	-
+"SMAA Edge Detection"	-
+"SMAA Material Setup"	-
+"SMAA Neighborhood blending"	-
+"SOGa Average SOG"	SOGa 平均对地航速
+"Sort Render Passes"	-
+"SPDa Average SPD"	SPDa 平均航速

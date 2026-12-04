@@ -1,0 +1,220 @@
+"Keyboard and mouse settings"	键盘和鼠标设置
+"Hotkey settings"	快捷键设置
+"NMEA settings"	NMEA 设置
+"Language and units settings"	语言和单位设置
+"Show performance statistics"	显示性能统计
+"Audio settings"	音频设置
+"Use system current"	使用系统洋流
+"Use system tide"	使用系统潮汐
+"Use system weather"	使用系统天气
+"Use system waves"	使用系统波浪
+"Use system date and time"	使用系统日期和时间
+"Use system wind"	使用系统风
+"Cirrus 100%, Cirrocumulus 100%, Cirrostratus 100%\nAltocumulus 100%, Altostratus 100%,\nCumulus 100%, Nimbostratus 100%\nTemperature 20*, Precipitation 100%, Fog 100%"	-
+"Wind speed"	风速
+"Current dir."	流向
+"Wind direction"	风向
+"Current 231*, 10kn"	-
+"WaveHeight 100%"	-
+"Wind 231*, 12kn"	-
+"Current speed"	流速
+"Tide -1.2m"	-
+"Auto zoom"	自动缩放
+"View angle"	视角
+"Shift ESC"	-
+"Depth of field"	景深
+"Help translating"	帮助翻译
+"Unit for depth"	深度单位
+"Fallback language"	备用语言
+"This language will be used when no translation is available"	没有译文时将使用此语言
+"User objects"	用户物体
+"Menu timeout"	菜单超时
+"Move camera directly"	直接移动镜头
+"Log output"	日志输出
+"Port nr."	端口号
+"Limit max. framerate"	限制最大帧率
+"Invert scroll direction"	反转滚动方向
+"Invert mouse buttons"	交换鼠标左右键
+"Activate NMEA"	启用 NMEA
+"0 connections"	-
+"Chat message"	聊天消息
+"or game controller"	或游戏手柄
+"Click max. mouse moved"	点击时鼠标最大移动距离
+"Log file"	日志文件
+"Current frame rate"	当前帧率
+"Droplets on camera"	镜头水滴
+"Click max. duration"	点击最长时长
+"Mouse scrollspeed"	鼠标滚动速度
+"Nr of boats nearby"	附近船只数量
+"Reduce framerate when inactive"	非活动时降低帧率
+"Horizon steady"	地平线保持水平
+"Activate AIS"	启用 AIS
+"Color scheme"	配色方案
+"Motion blur"	动态模糊
+"Film grain"	胶片颗粒
+"(broadcasted at 2.5 minute interval)"	（每 2.5 分钟广播一次）
+"Game controller speed"	游戏手柄速度
+"Hotkey name"	快捷键名称
+"Mute when inactive"	非活动时静音
+"Mouse speed"	鼠标速度
+"The level of detail of nearby boats is automatically reduced when there are many boats around you. Set the nr of boats at which the LOD distance is 50%."	周围船只较多时，附近船只的细节等级会自动降低。请设置 LOD 距离降至 50% 时的船只数量。
+"OSM buildings"	OSM 建筑
+"Use defaults"	使用默认值
+"Music volume"	音乐音量
+"alt escape"	-
+"Overall volume"	总音量
+"Enter file name..."	输入文件名...
+"Video settings"	视频设置
+"To startline"	前往起航线
+"Event name here"	-
+"Practice races"	练习赛
+"Race 1234 nm.\n2024-10-21 12:00 - 2024-10-22 -17:00"	-
+"Start 2 min."	2 分钟后开始
+"Sail event mini"	-
+"Setup new practice race"	设置新的练习赛
+"Use race course"	使用比赛航线
+"Start 1 min."	1 分钟后开始
+"123 nm to mark 6 of 7\ncapsized, heading 279*, 12.3kn."	-
+"12.34 nm"	-
+"New practice race"	新建练习赛
+"Richard Knol - The Unsinkable III"	-
+"Username rf fwe fwe wgrgreg"	-
+"Practice races nearby"	附近的练习赛
+"Make sure you have switched to the boat you want to use"	请确认已切换到你要使用的船
+"Event details"	赛事详情
+"699 sec. to start"	-
+"1234 contestants"	-
+"Restrict to class"	限定船级
+"Register as"	报名身份
+"Sail when offline"	离线时继续航行
+"Start 5 min."	5 分钟后开始
+"Check in closes in 13d 14h 5m"	-
+"Max. subscriptions"	最大报名数
+"Edit course"	编辑航线
+"0.234 points"	-
+"Autosail, sail offline"	自动航行、离线航行
+"Allow engine"	允许使用引擎
+"Previous practice races"	以往的练习赛
+"Rank 123"	-
+"Open for"	开放对象
+"Distance xxx nm"	-
+"Wed 2023-12-29 23:30 \nto Thu 2023-12-30 23:30 UTC "	-
+"Sailor types"	水手类型
+"Name of the event here"	-
+"Passed next mark"	已通过下一个航标
+"Edit participant"	编辑参赛者
+"Remove from event"	从赛事中移除
+"Subscription fee"	报名费
+"Plus boat designs:"	另加船型设计：
+"Only events that are restricted to 1 class or 1 boat design count for the sailor rankings"	只有限定单一船级或单一船型设计的赛事才计入水手排名
+"Enter bubbles..."	输入泡泡数...
+"No badge"	无徽章
+"Needs to pass mark again"	需要再次通过航标
+"New sail event"	新建航海赛事
+"Organized by xxxxxx"	-
+"1st prize 123 bubbles, 2nd prize 123 bubbles, 3rd prize 123 bubbles"	-
+"Reduce speed offline"	离线时降低航速
+"3rd prize"	三等奖
+"Badge upon completion"	完赛徽章
+"Start to"	开始时间至
+"Or: copy settings and course from"	或：复制设置和航线自
+"Subscription fee\t"	报名费\t
+"123 nm"	-
+"Start from"	开始时间自
+"2nd prize"	二等奖
+"1st prize"	一等奖
+"Only works if crew is offline"	仅在船员离线时有效
+"Show on map"	在地图上显示
+"Take food and water into account"	考虑食物和淡水
+"Allow GPS"	允许使用 GPS
+"25 subscriptions"	-
+"You can earn this badge\n"	你可以获得此徽章\n
+"No GPS, No AR view, Carry food and water, Max. [nr] subscriptions"	禁用 GPS，禁用 AR 视图，携带食物和淡水，最多 [nr] 人报名
+"Image (4:3)..."	图片（4:3）...
+"Put back in event"	重新加入赛事
+"Waypoint\nN52*23.56\nW179*53.56\n3.4nm, 235*"	-
+"Next waypoint\n3.4nm, 235*"	-
+"Object of interest\nheight 350m.\n3.4nm, 235*"	-
+"Next mark\n3.4nm, 235*"	-
+"Mark\n3.4nm, 235*"	-
+"Raise to level"	抬升至高度
+"Lower to level"	降低至高度
+"Edit vegetation\n"	编辑植被\n
+"Load model"	加载模型
+"Tidal current entry"	潮流条目
+"Add terrain color entry"	添加地形颜色条目
+"More trees"	更多树木
+"Edit terrain height\n"	编辑地形高度\n
+"65536 verts."	-
+"Less grass"	更少草地
+"Brush size"	笔刷大小
+"More grass"	更多草地
+"Show ruler"	显示标尺
+"Custom model"	自定义模型
+"Backups for current region"	当前区域的备份
+"Last edited"	最后编辑
+"Water color"	水色
+"Object name"	物体名称
+"Main model"	主模型
+"Add water color entry"	添加水色条目
+"Restore backup"	恢复备份
+"Next edit after this version"	此版本之后的下一次编辑
+"Tidal current"	潮流
+"Richård Knølé, 2021.04.25 23:34"	-
+"Level to"	整平至
+"By Richard Knol"	-
+"Fewer trees"	更少树木
+"Select an object in the world, or click the Add button to place a new object\n"	在世界中选择一个物体，或点击“添加”按钮放置新物体\n
+"Edits that were altered by Richard Knol"	-
+"Place objects\n"	放置物体\n
+"Richard Knol, 2021.04.25 23:34"	-
+"Example: 0-10W 10-40R 40-60G 60-270W"	示例：0-10W 10-40R 40-60G 60-270W
+"Big font title of this card"	-
+"Replace fixed light: [light] ..."	替换固定灯标：[light] ...
+"Click to restore fixed light..."	点击恢复固定灯标...
+"Add new entry instead..."	改为添加新条目...
+"Ground color"	地面颜色
+"Adjust sealevel"	调整海平面
+"Place objects"	放置物体
+"Hardware name"	硬件名称
+"Normal map..."	法线贴图...
+"Terrain height"	地形高度
+"Objects nearby"	附近的物体
+"Smooth surface"	平滑表面
+"Keep in mind that your edits are immediately visible to all sailors.\nThere is no test-mode.\n\nBest get into contact with the Discord group Sailaway Scenery Design (SSD) to coordinate edits and make sure your edits don't interfere with the work of others.\n\nWhen you created something beautiful, tell it to world. Add a Sailor Suggestion to promote your work and place it on social media.\n\nSome rules:\nDon't make fancy non-existent islands\nDon't make the water deeper than it is in the real world.\nAnd only use these functions to make a better representation of the real world for all sailors.\n\nAbout the waterdepth:\nNautical charts often show depth with respect to low tide. Beware that the Sailaway map shows the waterdepth with respect to the mean waterlevel.\n\nTips for optimal performance:\n- Use a big brush and improve later with a smaller brush. The bigger the brush, the smaller the download size for the sailors.\n- The more edits, the longer the download time. So try not to update the terrain further in land, unless you have to and try not to change the seafloor in great detail unless it might cause boats to run aground. \n- Before you upload a custom 3D object, check if you can get roughly the same result by using the standard objects that come with Sailaway. The default objects will load much faster.\n- If you do upload 3D objects, try to limit the number of vertices and number of materials as much as possible and keep the textures as small as possible. The objects will most often be viewed from a distance and tiny details will not be visible.\n\nHappy Sailing!"	请记住，你的编辑会立即对所有水手可见。\n没有测试模式。\n\n最好联系 Discord 群组 Sailaway Scenery Design（SSD），协调编辑，确保你的修改不会影响他人的工作。\n\n做出漂亮的作品后，就告诉全世界吧。添加一条“水手推荐”来宣传你的作品，并分享到社交媒体。\n\n几条规则：\n不要造出现实中不存在的奇幻岛屿。\n不要把水深改得比现实世界更深。\n这些功能只应用于让所有水手看到更真实的世界。\n\n关于水深：\n海图上的水深通常以低潮面为基准。请注意，Sailaway 地图上的水深以平均海平面为基准。\n\n优化性能的建议：\n- 先用大笔刷，再用小笔刷细修。笔刷越大，水手需要下载的数据越小。\n- 编辑越多，下载时间越长。因此除非必要，尽量不要修改内陆深处的地形；除非可能导致船只搁浅，也不要过度细致地修改海床。\n- 上传自定义 3D 物体前，先看看用 Sailaway 自带的标准物体能否达到差不多的效果。默认物体加载快得多。\n- 如果确实要上传 3D 物体，请尽量减少顶点数和材质数，纹理也尽量小。这些物体大多是从远处看的，细节反正看不清。\n\n航行愉快！
+"Nearest other entry +34.5 m.\nat 12345 miles West (N 52*345.3' E 172*56.5'), radius 2 degrees\nBy Gerrit de Zwemkampioen"	-
+"Warning: Any changes will affect all instances of this model"	警告：任何修改都会影响此模型的所有实例
+"Color(s)"	颜色
+"Light char."	灯质
+"Scale Z"	Z 轴缩放
+"Mean waterlevel (meters)"	平均海平面（米）
+"123* 12.1kn."	-
+"Material 1"	-
+"Spring tide"	大潮
+"Neap tide"	小潮
+"Computed values"	计算值
+"Replace Open Streetmap building"	替换 OpenStreetMap 建筑
+"Cutout transparency"	镂空透明
+"Standard text font description of this card. There is so much to tell. There is hardly enough room"	-
+"Shift-Click to edit point\nCtrl-Click to edit line"	Shift+点击编辑点\nCtrl+点击编辑线
+"Max. current occurs"	最大流速出现于
+"Scale Y"	Y 轴缩放
+"Warning: Changing the mean waterlevel will also affect other areas in a radius around this point."	警告：修改平均海平面也会影响此点周围一定半径内的其他区域。
+"Scale X"	X 轴缩放
+"Top mark"	顶标
+"Enter max. current in rising direction"	输入涨潮方向的最大流速
+"Color Intensity"	颜色强度
+"Fog signal"	雾号
+"Avg. tide"	平均潮汐
+"relative to high tide (default is 3 hours before high tide = -180 minutes)"	相对于高潮（默认为高潮前 3 小时 = -180 分钟）
+"Color tone"	色调
+"Speed U (W -> E)"	速度 U（西 -> 东）
+"Buoy shape"	浮标形状
+"Speed V (S -> N)"	速度 V（南 -> 北）
+"mean 99.9m\ntide -0.1m"	-
+"Other entries near to this, camera or map position"	此处、镜头或地图位置附近的其他条目
+"Entry method"	录入方式
+"Building 232435546879"	-
+"No objects nearby"	附近没有物体
+"Show water"	显示水面
+"Apply above water"	应用于水面以上

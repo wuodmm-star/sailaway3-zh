@@ -1,0 +1,220 @@
+"Offline sailing allowed"	允许离线航行
+"Alpha intro"	-
+"Alpha explain"	-
+"Alpha menu"	-
+"Say something about this image..."	说说这张图片...
+"Route title"	航线标题
+"Edit logbook title"	编辑航海日志标题
+"Modal window"	-
+"Buoy counter clockwise"	逆时针绕浮标
+"Buoy clockwise"	顺时针绕浮标
+"HDG 173°\r\nTWA 52°\r\nCOG 174°\r\nAWA 246°"	-
+"Vertical position"	垂直位置
+"Horizontal position"	水平位置
+"Expected duration"	预计时长
+"Adjust boat state"	调整船只状态
+"Tutorial info"	教程信息
+"Avatar orientation"	角色朝向
+"Duration 30 minutes"	-
+"TWS\t"	-
+"Zoom level"	缩放级别
+"Step title"	步骤标题
+"Requires a boat of type [boattype]"	需要 [boattype] 类型的船
+"Skills level needed"	所需技能等级
+"What can you learn..."	你能学到什么...
+"Wave length"	波长
+"00 UTC"	-
+"Big text font in window header"	-
+"By sailorname"	-
+"Adjust moored position"	调整系泊位置
+"Standard text font in window header Sndard text font in window header Standard text font in window header Standard text font in window header Standard text font in window header Standard text font in window header Standard text font in window header "	-
+"Medium high clouds"	中云
+"Copy to:"	复制到：
+"Optimize trim"	优化调帆
+"Add step"	添加步骤
+"Copy for myself"	复制给自己
+"Copy to someone else"	复制给他人
+"Copy inventory"	复制物品
+"Or boat design"	或船型设计
+"Run tutorial"	运行教程
+"Low clouds"	低云
+"High clouds"	高云
+"Image (16:9)..."	图片（16:9）...
+"Specs left"	-
+"You have [amount] bubbles"	你有 [amount] 泡泡
+"10 bubbles"	10 泡泡
+"Support Sailaway"	支持 Sailaway
+"You've got plenty of bubbles (2300)"	-
+"Balance -23000"	-
+"100 bubbles"	100 泡泡
+"Bought [item] from [user]"	从 [user] 购买了 [item]
+"Specs right"	-
+"Your review..."	你的评价...
+"My review"	我的评价
+"2025-03-15  Anonymous"	-
+"People often think of multimillion dollar businesses when they think of games. But that does not count for Sailaway. Sailing is only a small niche market. And the sales are in correspondence to that. \n\nBut the code base of Sailaway is enormous. The servers have to deal with a massive single world that is populated by all sailors both offline and online. It holds a full scale model of the entire earth and provides heightmaps on demand. It provides weather data, ocean currents and tides. It computes an accurate celestial sky at any location. It has to compute the aerodynamics of the sails, the hydrodynamics of the hull, the forces of the foils, the forces of the waves, all in real time. Only very few games game have this level of complexity.\n\nAnd yet, Sailaway is just a one man operation, trying to make the best sailing simulation game possible. Not to make a fortune, but out of pure passion for sailing. Money is merely needed to make it possible to work full time on Sailaway and not having to take on other freelance projects in order to sustain a simple living.\n\nIf you share this passion and want to support the further development of Sailaway, you can choose to donate some of your bubbles. Your support is greatly appreciated and you'll receive a personal thank you email.\n"	说起游戏，人们常常想到年入数百万美元的大公司，但 Sailaway 并非如此。帆船只是一个小众市场，销量也与之相称。\n\n然而 Sailaway 的代码量非常庞大。服务器要支撑一个巨大的单一世界，所有在线和离线的水手都在其中。它包含整个地球的等比例模型，按需提供高度图；提供天气数据、洋流和潮汐；在任何位置计算精确的星空。它还要实时计算帆的空气动力学、船体的流体动力学、水翼的受力和波浪的作用力。很少有游戏达到这样的复杂度。\n\n而 Sailaway 只是一个人在开发，努力打造最好的帆船模拟游戏。不是为了发财，而是出于对帆船的纯粹热爱。收入只是为了能全职投入 Sailaway，而不必为了维持简单的生活去接其他外包项目。\n\n如果你也有这份热情，想支持 Sailaway 的后续开发，可以选择捐赠一些泡泡。非常感谢你的支持，你还会收到一封亲笔感谢邮件。\n
+"Market item title"	-
+"Show reviews..."	查看评价...
+"Delete\t"	删除\t
+"Yes, I support Sailaway"	是的，我支持 Sailaway
+"Show transactions"	查看交易
+"Ok, let's pay it"	好，付款
+"Get some bubbles"	获取泡泡
+"Ok, let's buy it"	好，购买
+"Enter amount..."	输入金额...
+"Instrument name..."	仪表名称...
+"Select an instrument on the screen..."	在屏幕上选择一个仪表...
+"Part name"	部件名称
+"Snap to grid"	对齐网格
+"Select instrument value"	选择仪表数值
+"Describe your instrument..."	描述你的仪表...
+"Value definitions"	数值定义
+"Font size"	字号
+"Center of rotation"	旋转中心
+"Position of display area"	显示区域位置
+"Font size decimals"	小数字号
+"Value definition"	数值定义
+"Sell on market"	在市场出售
+"Trim line info panel position"	调帆索信息面板位置
+"Color positive"	正值颜色
+"Color negative"	负值颜色
+"Semi circle section"	半圆区段
+"Font style"	字体样式
+"Size of display area"	显示区域大小
+"Value type..."	数值类型...
+"Display settings"	显示设置
+"Squeeze horizontal"	水平压缩
+"Aspect ratio (w:h)"	宽高比（宽:高）
+"Auto save"	自动保存
+"Make positive |value|"	取绝对值 |value|
+"Display on boat"	在船上显示
+"Url to webpage..."	网页链接...
+"Use Dft."	使用默认值
+"Add instrument"	添加仪表
+"Show on marketplace"	在市场上显示
+"#color..."	-
+"#FFFFFF"	-
+"Background\ndisplay area..."	显示区域\n背景...
+"On board displays"	船载显示屏
+"Shipping route schedule"	航运路线时刻表
+"Ships on shipping route "	航运路线上的船舶
+"Import CSV"	导入 CSV
+"Waypoint on shipping route"	航运路线上的航点
+"Total distance 24.52nm"	-
+"Ship type for shipping route"	航运路线的船舶类型
+"Waypoints on shipping route "	航运路线上的航点
+"MTWTFSS 23:23"	-
+"Shipping route schedule entry"	航运路线时刻表条目
+"Any Platform supply vessel with loa between 1234 and 1234"	-
+"Ship type"	船舶类型
+"Info shipping"	航运信息
+"Import model"	导入模型
+"Ship designs"	船舶设计
+"Ship design name"	船舶设计名称
+"Ship design"	船舶设计
+"Simulate load"	模拟载货
+"% on this route"	%（在此航线上）
+"Info import shipping route"	导入航运路线说明
+"Shipping routes"	航运路线
+"Or: Only this ship"	或：仅此船舶
+"Main texture and optional emission texture for night time"	主纹理，以及可选的夜间自发光纹理
+"Time since start"	开始以来的时间
+"% of all ships"	%（占全部船舶）
+"% of traffic\n"	%（占交通量）\n
+"LOA (m.)"	总长（米）
+"Variation 4:"	变体 4：
+"model will be scaled to fit"	模型将被缩放以适配
+"Variation 1:"	变体 1：
+"when fully loaded"	满载时
+"Max. deviation"	最大偏差
+"Lower vessel (m.)"	船体下沉（米）
+"Variation 2:"	变体 2：
+"Keep in mind that your edits are visible to all sailors.\nThere is no test-mode.\n\nBest get into contact with the Discord group Sailaway Scenery Design (SSD) to coordinate edits and make sure your edits don't interfere with the work of others.\n\nWhen you created something beautiful, tell it to world. Add a Sailor Suggestion to promote your work and place it on social media.\n\nSome rules:\nTry to recreate actual real world vessels and shipping routes. \nIn contradiction with this: It would be great if there were more wind powered cargo vessels in the world. So replacing a ship with a wind aided or wind drive version is allowed as long as the design is realistic. \n\nDon't add crazy designs or impossible routes. And dont create offending textures, texts or designs either. \n\nIf you upload 3D objects, try to limit the number of vertices and number of materials as much as possible and keep the textures as small as possible. The objects will most often be viewed from a distance and tiny details will not be visible anyway.\n\nHappy Sailing!"	请记住，你的编辑对所有水手都可见。\n没有测试模式。\n\n最好联系 Discord 群组 Sailaway Scenery Design（SSD），协调编辑，确保你的修改不会影响他人的工作。\n\n做出漂亮的作品后，就告诉全世界吧。添加一条“水手推荐”来宣传你的作品，并分享到社交媒体。\n\n几条规则：\n尽量还原真实世界中的船舶和航运路线。\n不过也有例外：如果世界上能有更多风力货船就太好了。因此，只要设计合理，可以把船舶替换为风力辅助或风力驱动的版本。\n\n不要添加离谱的设计或不可能的航线，也不要制作冒犯性的纹理、文字或设计。\n\n上传 3D 物体时，请尽量减少顶点数和材质数，纹理也尽量小。这些物体大多是从远处看的，细节反正看不清。\n\n航行愉快！
+"with LOA (m.)"	总长（米）为
+"Using variation"	使用变体
+"Days of week"	星期
+"Carry load"	载货
+"Variation 3:"	变体 3：
+"Date from"	开始日期
+"Departure time"	出发时间
+"Any ship of type"	任意此类型的船舶
+"Variation 5:"	变体 5：
+"Date to"	结束日期
+"Ships on this route:"	此航线上的船舶：
+"Or: Frequency"	或：频率
+"Shipping route name"	航运路线名称
+"Read this first"	请先阅读
+"hh:mm..."	时:分...
+"Main texture..."	主纹理...
+"99 materials, 99999 vertices, 99999 triangles, raw size: 9999 x 9999 x 9999 m."	-
+"Ursa Minor"	小熊座
+"Canis Minor"	小犬座
+"Triangulum Australe"	南三角座
+"Corona Borealis"	北冕座
+"Boötes"	牧夫座
+"Corona Australis"	南冕座
+"Pisces Austrinus"	南鱼座
+"Ursa Major"	大熊座
+"Canis Major"	大犬座
+"Leo Minor"	小狮座
+"Tide 0.5m"	-
+"Members:"	成员：
+"Pictures:"	图片：
+"Club name"	俱乐部名称
+"Event name\n"	赛事名称\n
+"Event name"	赛事名称
+"No image set"	未设置图片
+"Pay team members per month"	每月向团队成员支付
+"Pay pubbles"	支付泡泡
+"Slogan here"	-
+"Apply for membership"	申请加入
+"Descr here"	-
+"Boats:"	船只：
+"Sailing clubs:"	帆船俱乐部：
+"Sailor details"	水手详情
+"Pay bubbles"	支付泡泡
+"Team name"	团队名称
+"End friendship"	解除好友
+"Friends:"	好友：
+"Initial fee 1 bubbles"	-
+"Club news"	俱乐部新闻
+"Become friends"	加为好友
+"Team details"	团队详情
+"Authorizations here\t"	-
+"Avatar textures"	角色纹理
+"Upcoming events:"	即将举行的赛事：
+"Delete membership"	取消会籍
+"Membership applications need to be confirmed first"	入会申请需要先经过确认
+"Warning: Everything shown here is also shared on the sailaway.world website. Do not enter or upload anything personal."	警告：这里显示的所有内容也会公开在 sailaway.world 网站上。请勿输入或上传任何个人信息。
+"Team news"	团队新闻
+"Results:"	成绩：
+"Avatar color"	角色颜色
+"Closed club"	非公开俱乐部
+"Team roles"	团队角色
+"Your logo (4:3)..."	你的标志（4:3）...
+"Enter hex..."	输入十六进制颜色...
+"#CC6666"	-
+"Membership fee per 3 months"	每 3 个月的会费
+"One time fee or fee for first 3 months"	一次性费用或前 3 个月的费用
+"Add picture"	添加图片
+"Architect (edit world and buildings)"	建筑师（编辑世界和建筑）
+"Commodore (best have multiple commodores)"	会长（最好设多名会长）
+"Organizer (events and races)"	组织者（赛事和比赛）
+"Sailor (may sail on club boats)"	水手（可驾驶俱乐部的船）
+"Receive messages about races"	接收比赛消息
+"Your picture (4:3)..."	你的图片（4:3）...
+"Commodore, architect, organizer, top sailor"	会长、建筑师、组织者、顶尖水手
+"Club authorizations"	俱乐部权限
+"New event"	新建赛事
+"New badge"	新建徽章
+"Club details"	俱乐部详情
+"Organized by"	组织者
+"Copy settings and course from"	复制设置和航线自
+"Say something about yourself..."	介绍一下自己...
+"About this picture..."	关于这张图片...
+"Sticker back..."	贴纸背面...
+"Sticker front..."	贴纸正面...
+"Subscription fee..."	报名费...
+"Where do you live..."	你住在哪里...
+"Your motto..."	你的座右铭...
+"Friends list"	好友列表

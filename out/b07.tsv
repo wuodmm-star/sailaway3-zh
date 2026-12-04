@@ -1,0 +1,250 @@
+"The _boat stopped collecting speed data"	船已停止收集航速数据
+"The builder was not properly initialized."	-
+"The clew is out of reach"	够不到帆后角
+"The descriptor is not a socket"	-
+"The FieldInfo object is not valid."	-
+"The provided connection is not valid"	-
+"The public key is not valid."	-
+"The ScriptableRenderContext member is not set."	-
+"The socket handle is not valid."	-
+"The socket has been shut down"	-
+"The specified value is not valid."	-
+"The stream does not support reading."	-
+"The stream does not support seeking"	-
+"The stream does not support writing."	-
+"The water depth is now ignored"	现在忽略水深
+"This feature is not currently implemented."	-
+"This stream does not support reading"	-
+"This stream does not support writing"	-
+"Time out loading land and seafloor"	加载陆地和海床超时
+"Unable to find the specified file."	-
+"Use this boat design for a"	将此船型设计用于
+"VMGdes Velocity made good towards destination"	VMGdes 朝目的地的有效航速
+"VMGtwd Velocity made good towards TWD"	VMGtwd 朝真风向的有效航速
+"VMGwpt Velocity made good towards waypoint"	VMGwpt 朝航点的有效航速
+"While you were not on board"	你不在船上期间
+"Would you like to become friends?"	要加为好友吗？
+"XML name start character is expected."	-
+"XR Copy Depth Dummy Render Target"	-
+"You can't adjust your provisions anymore"	你已无法再调整补给
+"You're already participating in an event"	你已经在参加一项赛事
+"You've reached the first log book"	已经是第一本航海日志
+"An undefined NumberStyles value is being used."	-
+"At least one object must implement IComparable."	-
+"Attempting to add an entry without indices."	-
+"Attempting to add an entry without vertices."	-
+"Attempting to disconnect an already disconnected connection"	-
+"Boat stopped sailing when it ran aground"	船搁浅后停止了航行
+"Boom that rotates with the main sail."	随主帆转动的帆杆。
+"Boom that rotates with the mizzen sail."	随后桅帆转动的帆杆。
+"CacheTextGenerationInfo should only be called for ATG."	-
+"Camera Switcher needs a Camera component attached"	-
+"Can not add properties to default context"	-
+"Can not write to a closed TextWriter."	-
+"Can't create a named channel via crossappdomain"	-
+"Can't have a byref of a byref"	-
+"ColorMaskTextureToShadingRateImage: Vrs image not a texture 2D."	-
+"column | row | column-reverse | row-reverse"	-
+"Control with no name in layout '"	-
+"Do you want to save your changes"	要保存修改吗
+"Do you want to stop the tutorial"	要停止教程吗
+"Draw Cells used for loading and streaming."	-
+"Expecting an unsigned integer for specifier `"	-
+"Failure has occurred while loading a type."	-
+"FieldInfo does not match the target Type."	-
+"GCHandle value belongs to a different domain"	-
+"Insufficient state to return the real object."	-
+"IsMainDirectionRTL should only be called for ATG."	-
+"LayoutDataStore requires at least one component size."	-
+"Length + bound must not exceed Int32.MaxValue."	-
+"NetworkDriver is not configured to track statistics."	-
+"New memberships need to be confirmed first"	新成员需要先经过确认
+"No Boat component found in parents. Disabling"	-
+"No handle of the given name exists."	-
+"No process is associated with this object."	-
+"No scalers found. No scaler profile applied."	-
+"normal | italic | bold | bold-and-italic"	-
+"normal | nowrap | pre | pre-wrap"	-
+"Object fields may not be properly initialized"	-
+"Only readonly items can be made persistent."	-
+"Part of OID doesn't fit in Int32"	-
+"Please go back to your own boat"	请回到你自己的船上
+"Please start Sailaway from your Steam library"	请从 Steam 库中启动 Sailaway
+"Primary Touch Primary Touch Start Position X"	-
+"Primary Touch Primary Touch Start Position Y"	-
+"Registering subsystem descriptor with duplicate ID '"	-
+"Remove this person from your friend list?"	要将此人从好友列表中删除吗？
+"Restoring dynamic resolution scale factor to 1.0"	-
+"Setrendertarget is not allowed in this context"	-
+"ShadingRateImageToColorMaskTexture: Output target handle is not valid."	-
+"Show all the active occluder context textures."	-
+"Teleporting will end the current sail event"	传送将结束当前的航海赛事
+"The _boat has started collecting speed data"	船已开始收集航速数据
+"The driver name must not be empty."	-
+"The key already existed in the dictionary."	-
+"The rotating part of the steering wheel."	舵轮的转动部分。
+"The serialization stream contains no inner exceptions."	-
+"The specified registry key does not exist."	-
+"The walkable deck area is not defined"	未定义可行走的甲板区域
+"The water depth is no longer ignored"	不再忽略水深
+"This auto sail mode is not allowed"	不允许使用此自动航行模式
+"This parser does not support document type."	-
+"This stream does not support seek operations."	-
+"Time value was out of era range."	-
+"Timeout is too big. Maximum is Int32.MaxValue"	-
+"TMP Handle White Space & Control Character"	-
+"Too many sprite tiles on Image \""	-
+"Unable to load font face for ["	-
+"Unable to load font face from ["	-
+"VFXSpawnerState : Unexpected calling twice prepare wrapper"	-
+"Would you like to come on board?"	要登船吗？
+"You have abandoned the challenge by teleporting"	你因传送而放弃了挑战
+"You have abandoned the race by teleporting"	你因传送而放弃了比赛
+"You're diving too far from the boat"	你潜得离船太远了
+"A single sample texture was created with bindTextureMS."	-
+"Blend between lighting scenarios by adjusting this slider."	-
+"Cancel the route and create a new one"	取消航线并新建一条
+"Choose between modes that validate pixel on screen."	-
+"Combine the information over all slots per material."	-
+"Create a deck layout for the SA2 boats"	为 SA2 的船创建甲板布局
+"Dimensions for source and destination texture doesn't match."	-
+"Do you really want to delete the article"	确定要删除这篇文章吗
+"Do you really want to delete the paragraph"	确定要删除这个段落吗
+"Do you really want to delete the step"	确定要删除这个步骤吗
+"Do you really want to delete this logbook"	确定要删除这本航海日志吗
+"Do you really want to delete this texture"	确定要删除这个纹理吗
+"Do you wish to join this sailing club?"	你想加入这个帆船俱乐部吗？
+"Enable to log information output from each frame."	-
+"EntityId size has changed, please fix the code."	-
+"Failed SupportsTextureFormat; format is not a valid TextureFormat"	-
+"Fixed hydrofoil in the center of the boat"	船中央的固定水翼
+"Function does not accept floating point Not-a-Number values."	-
+"Gaff that rotates with the main gaff sail"	随主斜桁帆转动的斜桁
+"Gaff that rotates with the mizzen gaff sail."	随后桅斜桁帆转动的斜桁。
+"have unique names with respect to existing layouts."	-
+"Hold down Shift while you click to edit"	按住 Shift 点击进行编辑
+"Incorrect data in boat while saving boat position."	-
+"Input string was not in a correct format."	-
+"Line breaking recursion max threshold hit... Character ["	-
+"Maximum overdraw count allowed for a single pixel."	-
+"Mesh can not have more than 65000 vertices"	网格顶点数不能超过 65000
+"Meshes need to be smaller than 64K vertices"	网格顶点数必须少于 64K
+"More than byte.MaxValue InputActionMaps in a single InputActionState"	-
+"More than ushort.MaxValue bindings in a single InputActionState"	-
+"More than ushort.MaxValue-1 controls in a single InputActionState"	-
+"More than ushort.MaxValue-1 interactions in a single InputActionState"	-
+"No baselineFunction function set in this node's config"	-
+"No measure function set in this node's config"	-
+"Only compatible with the Native Render Pass Compiler."	-
+"Only directional lights are supported as main light."	-
+"Overlays render pipeline textures to validate the scene."	-
+"ProfilerRecorderHandle is not initialized or is not available"	-
+"Shows input color clipped to {0 to 1}"	-
+"Simulator stage maximum packet count can't be modified."	-
+"Simulator stage maximum packet size can't be modified."	-
+"String was not recognized as a valid Boolean."	-
+"String was not recognized as a valid DateTime."	-
+"Switch off the auto navigation to steer manually"	关闭自动导航后才能手动掌舵
+"Thank you for your donation.\nYou're the best!"	感谢你的捐赠。\n你是最棒的！
+"The LinkedList node already belongs to a LinkedList."	-
+"The next pass got merged into this pass."	-
+"The operation is not allowed on non-connected sockets."	-
+"The socket must not be bound or connected."	-
+"The wait completed due to an abandoned mutex."	-
+"There are no refunds when canceling your registration"	取消报名不予退款
+"There can be only one active Event System."	-
+"This operation is only allowed once per object."	-
+"TimeSpan does not accept floating point Not-a-Number values."	-
+"Total Visible Primitives (Cameras | Lights | Both)"	-
+"Tried to release bricks from an empty Cell."	-
+"Unable to convert file contents to 3D model"	无法将文件内容转换为 3D 模型
+"Use the icons below to edit this design"	使用下方图标编辑此设计
+"Validate a material based on a specific hue."	-
+"Validate a material based on a specific Saturation."	-
+"Value does not fall within the expected range."	-
+"Value does not refer to a valid string."	-
+"VFXSpawnerState : SetWrapValue is reserved to CreateWrapper object"	-
+"You are about to leave this sailing club."	你即将退出这个帆船俱乐部。
+"You are not authorized to edit this area"	你无权编辑此区域
+"You must specify bindItem if makeItem is specified."	-
+"You must specify makeItem if bindItem is specified."	-
+"You need to be commodore of this club"	你需要是这个俱乐部的会长
+"You need to be manager of this team"	你需要是这个团队的管理者
+"You passed the mark in the wrong direction!"	你从错误的方向绕过了航标！
+"An address incompatible with the requested protocol was used"	-
+"An established connection was aborted in your host machine."	-
+"Append access can be requested only in write-only mode."	-
+"Attempted to read past the end of the stream."	-
+"Attempted to Seek before the beginning of the stream"	-
+"Binding accessor must point to composite or part binding"	-
+"Can't seek back over pre-existing data in append mode"	-
+"Choose the texture channel used to validate the scene."	-
+"Do you want to delete the entire Sailors' Suggestion"	要删除整条水手推荐吗
+"Enable streaming as many cells as possible every frame."	-
+"EndReceiveFrom can only be called once per asynchronous operation"	-
+"Expected a matching number of component names and components."	-
+"Given event is not a StateEvent or a DeltaStateEvent"	-
+"Input string was either empty or contained only whitespace."	-
+"Insufficient memory to continue the execution of the program."	-
+"Load factor needs to be between 0.1 and 1.0."	-
+"LoadRawTextureData: not enough data provided (will result in overread)."	-
+"Motion Reprojection {R=Prior G=This Sqrt Luma Feedback Diff, B=Offscreen}"	-
+"MSAA samples from source and destination texture doesn't match."	-
+"Must specify valid information for parsing in the string."	-
+"No element has been added to the descriptor yet"	-
+"No logbook found, do you want to start one"	未找到航海日志，要新建一本吗
+"No logbooks found, do you want to start one"	未找到航海日志，要新建一本吗
+"No Settings available. Did the Post Process Buildstep fail?"	-
+"Node \"trkseg\" or \"rte\" needs at least 2 entries"	-
+"Number of bits in DepthStencil format can't be negative."	-
+"Override the controls for Post Processing in the scene."	-
+"Passes can be merged but are not recorded consecutively."	-
+"Polar recorded data is reset for change in conditions"	天气条件变化，已重置记录的极曲线数据
+"Process must exit before requested information can be determined."	-
+"Recursive read lock acquisitions not allowed in this mode."	-
+"Reordering is disabled when the collection is being sorted."	-
+"Shows input color after conversion to reversible tonemaped space"	-
+"Slice count for source and destination texture doesn't match."	-
+"Sorry, the server is full. Please try again later"	抱歉，服务器已满，请稍后再试
+"Source and destination are not on the same device"	-
+"The given key was not present in the dictionary."	-
+"The LinkedList node does not belong to current LinkedList."	-
+"The next pass is not a raster render pass."	-
+"The next pass uses a different shading rate image"	-
+"The operation is not allowed on non-stream oriented sockets."	-
+"The pass is the last pass in the graph."	-
+"The read lock is being released without being held."	-
+"The requested address is not valid in this context"	-
+"The specified item does not exist in this KeyedCollection."	-
+"There are more than 500 waypoints in this route"	此航线的航点超过 500 个
+"There will be no refund of any bubbles paid."	已支付的泡泡不予退还。
+"This terminal does not suport setting the cursor position."	-
+"This will revert the boat back to default colors"	这会把船恢复为默认颜色
+"Try again later. If the problem persists, contact support@sailaway.world"	请稍后再试。如果问题仍然存在，请联系 support@sailaway.world
+"TypedReference can only be made on nested value Types."	-
+"Unable to read beyond the end of the stream."	-
+"Use the checkbox to disable MSAA in the scene."	-
+"Version string portion was too short or too long."	-
+"You can only call GUI functions from inside OnGUI."	-
+"You can't change the reef at this wind angle"	在这个风角下无法调整缩帆
+"Your balance is insufficient, best get some bubbles first"	余额不足，最好先获取一些泡泡
+"Your boat will continue drifting while you are offline"	你离线时，船会继续漂流
+"Your boat will continue sailing while you are offline"	你离线时，船会继续航行
+"Your boat will drift away while you are offline"	你离线时，船会漂走
+"Your boat will not sail while you are offline"	你离线时，船不会航行
+"Your boat will slowly drift on the sea anchor"	船会靠海锚缓慢漂流
+"Additional non-parsable characters are at the end of the string."	-
+"An item with the same key has already been added"	-
+"An item with the same key has already been added."	-
+"Bird Flock does not have a bird prefab assigned, aborting."	-
+"Click the plus icon to add it to the dashboard"	点击加号图标将其添加到仪表盘
+"Coroutine container not configured... did you forget to call Init?"	-
+"Couldn't find the required resources for the OnTilePostProcessFeature render feature."	-
+"Do you want to send a notification to the members"	要向成员发送通知吗
+"Enable to allow HDRP to capture information in the log."	-
+"Enable to log the current render graph's global resource usage."	-
+"EndRead can only be called once for each asynchronous operation."	-
+"EndWrite can only be called once for each asynchronous operation."	-
+"Graphics settings set to minimum values with Shift Shift S"	已通过 Shift Shift S 将图形设置调到最低
+"Insufficient space in the target location to copy the information."	-
+"Mismatch in number of MSAA samples when using resource '"	-

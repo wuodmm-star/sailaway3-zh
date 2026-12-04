@@ -1,0 +1,250 @@
+"NativeText has yet to be created or has been destroyed!"	-
+"NativeText.ReadOnly has yet to be created or has been destroyed!"	-
+"Nested render tree root should always have an outer renderData"	-
+"Pass merging is disabled so this pass was not merged"	-
+"Player preferences set to default values with Shift Shift P"	已通过 Shift Shift P 将玩家偏好恢复为默认值
+"Process has exited, so the requested information is not available."	-
+"Registry key names should not be greater than 255 characters."	-
+"RenderRequest has no destination texture, set one before sending request"	-
+"Tag end pass the point where we should start parsing"	-
+"The added or subtracted value results in an un-representable DateTime."	-
+"This boat is not correctly set up: fProbe not assigned"	-
+"UnsafeList has yet to be created or has been destroyed!"	-
+"UnsafeQueue has yet to be created or has been destroyed!"	-
+"UnsafeRingQueue has yet to be created or has been destroyed!"	-
+"UnsafeText has yet to be created or has been destroyed!"	-
+"You can still join by subscribing and then checking in"	你仍可以先报名再签到参加
+"You can't edit a tutorial while in a sail event"	参加航海赛事时无法编辑教程
+"You can't run a tutorial while in a sail event"	参加航海赛事时无法运行教程
+"You have pending changes. Save or revert those changes first"	你有未完成的修改，请先保存或撤销
+"You need to raise the anchor to adjust any trimlines"	需要先起锚才能调整调帆索
+"You need to turn the boat against the wind first"	需要先把船转向迎风
+"Your boat will stay in place while you are offline"	你离线时，船会停在原地
+"Your request will be pending until handled by the club."	你的申请将等待俱乐部处理。
+"A valid high surrogate character is between 0xd800 and 0xdbff, inclusive."	-
+"A valid low surrogate character is between 0xdc00 and 0xdfff, inclusive."	-
+"Bar to connect left rudder to central helm or right rudder"	将左舵连接到中央舵或右舵的连杆
+"Bar to connect right rudder to central helm or left rudder"	将右舵连接到中央舵或左舵的连杆
+"Can't add a boat with this design (no empty slot available)"	无法用此设计添加船只（没有空船位）
+"Can't set itemsSource directly. Override this controller to manage tree data."	-
+"End can only be called after a successful call to Begin."	-
+"Hide profiling scopes where elapsed time in each category is zero"	-
+"It is not possible marshal a proxy of a remote object."	-
+"Multiple Adaptive Resolution scalers created. They will interfere with each other."	-
+"Multiple PlayerInputManagers in the game. There should only be one PlayerInputManager"	-
+"Mutating a key collection derived from a dictionary is not allowed."	-
+"Mutating a value collection derived from a dictionary is not allowed."	-
+"none | [<length> | <percentage>] [ [<length> | <percentage>] <length>? ]?"	-
+"Offset and length must refer to a position in the string."	-
+"Only default scaler profile available. Reset all scalers to default profile."	-
+"Please use the static Release function instead which takes an IntPtr."	-
+"Select a sailor that will become the owner of the copy."	选择将成为副本所有者的水手。
+"Select another lighting scenario to blend with the active lighting scenario."	-
+"Set the size of the render pipeline texture in the scene."	-
+"Sort requires that stride matches the size of the source type"	-
+"TextHandle.textInfo should not be used with Advanced Text, use textGenerationInfo instead."	-
+"The name can be no more than 260 characters in length."	-
+"The render target sizes of the next pass do not match."	-
+"The timeout must represent a value between -1 and Int32.MaxValue, inclusive."	-
+"Types used as layouts have to be InputControls or InputDevices; '"	-
+"Use the checkbox to disable High Dynamic Range in the scene."	-
+"Value was either too large or too small for a character."	-
+"Value was either too large or too small for a Decimal."	-
+"Value was either too large or too small for a Double."	-
+"Value was either too large or too small for a Single."	-
+"Value was either too large or too small for a UInt16."	-
+"Value was either too large or too small for a UInt32."	-
+"Value was either too large or too small for a UInt64."	-
+"Value was either too large or too small for an Int16."	-
+"Value was either too large or too small for an Int32."	-
+"Value was either too large or too small for an Int64."	-
+"You need to contact the creator to buy a boat design"	需要联系作者才能购买船型设计
+"You need to untie the mooring lines to adjust any trimlines"	需要先解开系泊缆才能调整调帆索
+"Your screen resolution is less than 1920 x 1080 (Full HD)"	你的屏幕分辨率低于 1920 x 1080（全高清）
+"Boat did not sail offline because the auto navigation is not set"	未设置自动导航，船没有离线航行
+"Cascade count is not compatible with obsolete API, please use shadowCascadeCount instead."	-
+"Corrupt .resources file. Resource name extends past the end of the file."	-
+"Decimal can only round to between 0 and 28 digits of precision."	-
+"Enable to temporarily disable culling to assess if a pass is culled."	-
+"Enable to temporarily disable pass merging to diagnose issues or analyze performance."	-
+"New version loaded for the 1st time, clearing texture cache in background"	首次加载新版本，正在后台清理纹理缓存
+"No extra memory has been set up for history records; set extraMemoryPerRecord"	-
+"None of the discovered or specified addresses match the socket address family."	-
+"Only point, spot and directional shadow casters are supported in universal pipeline"	-
+"Operation is not valid due to the current state of the object."	-
+"select lnmnr as nr, lnmname as name from linename order by lnmnr"	-
+"Source is too long to fit into fixed string of this size"	-
+"The resource is created in this pass and cleared on first use."	-
+"The rudder blade of the central rudder that can be pulled up."	可拉起的中舵舵叶。
+"The rudder blade of the left rudder that can be pulled up."	可拉起的左舵舵叶。
+"The rudder blade of the right rudder that can be pulled up."	可拉起的右舵舵叶。
+"The url has been copied to your clipboard. Paste it with Ctrl-V."	链接已复制到剪贴板，按 Ctrl-V 粘贴。
+"The UTC representation of the date falls outside the year range 1-9999."	-
+"Touch history is no longer valid; the recorded history has been changed"	-
+"Unable to find a font file with the specified Family Name ["	-
+"Value was either too large or too small for a signed byte."	-
+"Value was either too large or too small for an unsigned byte."	-
+"Would you like to write a public report about this sail event?"	要为这场航海赛事写一篇公开报告吗？
+"You can only save reviews if you own a Sailaway III license"	拥有 Sailaway III 许可证才能保存评价
+"Closing this logbook will stop automatic logging until a new logbook is opened"	关闭这本航海日志后，自动记录将停止，直到打开新的日志
+"Corrupt .resources file. A resource name extends past the end of the stream."	-
+"Delete this boat design?\nThe slot becomes available for a new boat design."	删除此船型设计？\n该槽位将可用于新的船型设计。
+"Inconsistent state during activation; there may be two proxies for the same object"	-
+"Layout name has not been given and is not set in JSON layout"	-
+"No join action configured on PlayerInputManager but join behavior is set to JoinPlayersWhenJoinActionIsTriggered"	-
+"Only Base cameras can be rendered with standalone RenderSingleCamera. Camera will be skipped."	-
+"Process has exited or is inaccessible, so the requested information is not available."	-
+"RegistryKey.GetValue does not allow a String that has a length greater than Int32.MaxValue."	-
+"Remove this person from the club? Any paid bubbles will not be returned."	要将此人移出俱乐部吗？已支付的泡泡不会退还。
+"repeat-x | repeat-y | [ repeat | space | round | no-repeat ]{1,2}"	-
+"The next pass reads data output by this pass as a regular texture."	-
+"The stream is currently in use by a previous operation on the stream."	-
+"The tab to be set as active does not exist in this TabView."	-
+"You need a free slot first. Click on + to add a slot"	需要先有空闲槽位。点击 + 添加槽位
+"You need to be registered as Organizer with a sailing club for this"	需要在帆船俱乐部登记为组织者才能执行此操作
+"An attempt was made to move the position before the beginning of the stream."	-
+"because camera has dynamic resolution enabled. You can use a constant render scale instead."	-
+"CLIENT_HELLO - failure at this step likely means the server is rejecting secure connections"	-
+"Format String can be only \"G\", \"g\", \"X\", \"x\", \"F\", \"f\", \"D\" or \"d\"."	-
+"Must set actions on PlayerInput in order to be able to switch control schemes"	-
+"No Scaler Profiles available. Did you remove all profiles manually from the provider Settings?"	-
+"Runtime cursors other than the default cursor need to be defined using a texture."	-
+"Texture using Explicit size mode was create with either width or height at zero."	-
+"The binary data must result in a DateTime with ticks between DateTime.MinValue.Ticks and DateTime.MaxValue.Ticks."	-
+"The next pass uses a texture sampled in this pass as a render target."	-
+"The resource is a single sample resource, there is no multi-sample data to handle."	-
+"The resource was created as MSAA only resource, the data can never be resolved."	-
+"The Text Container component is now Obsolete and can safely be removed from ["	-
+"This boat design has been excluded from class participation due to unrealistic sailing characteristics"	此船型设计因航行特性不真实，已被取消船级参赛资格
+"Tried 20 times to connect to the multiplayer server. Are you using a firewall?"	已尝试连接多人服务器 20 次。你是否开启了防火墙？
+"Unable to add or remove items because the items source is a fixed size."	-
+"You can't run a tutorial for a boat that participates in a sail event"	参加航海赛事的船无法运行教程
+"A read lock may not be acquired with the write lock held in this mode."	-
+"Adding the specified count to the semaphore would cause it to exceed its maximum count."	-
+"Can only generate huffman codes up to alphabet size 256 and maximum code length 8"	-
+"Have you been asked by the team to join? The team will handle your request."	是团队邀请你加入的吗？团队会处理你的申请。
+"Show detailed status codes indicating why textures are not streaming or highlighting points of attention."	-
+"String was not recognized as a valid DateTime because the day of week was incorrect."	-
+"The resource is written by {pass} executed previously in the graph. The data is loaded."	-
+"The sum of the BaseUtcOffset and DaylightDelta properties must within plus or minus 14.0 hours."	-
+"This is the last pass in the graph, there are no other passes to merge."	-
+"To see the new deck layout on your boat design Sailaway needs to be restarted"	需要重启 Sailaway 才能在船型设计上看到新的甲板布局
+"To view vegetation, a, the video quality needs to be set to 80% or higher"	要显示植被，视频质量需要设为 80% 或更高
+"Values might not be fully updated if the camera you are inspecting is not rendered."	-
+"Format String can be only 'D', 'd', 'N', 'n', 'P', 'p', 'B', 'b', 'X' or 'x'."	-
+"Input count exceeds maximum count of support resources. Ensure to create support resources with enough space."	-
+"The native render pass optimizer never ran on this pass. Pass is standalone and not merged."	-
+"The resource is read by pass {pass} executed later in the graph. The data is stored."	-
+"The value needs to be either -1 (signifying an infinite timeout), 0 or a positive integer."	-
+"This will revert the trim lines and fittings back to the original for this boat design"	这会把此船型设计的调帆索和配件恢复为原样
+"You are about to leave this team. This can only be undone by the team manager."	你即将退出这个团队。只有团队管理者才能撤销此操作。
+"You can create and sell your own liveries for your favorite boats with the Boat Designer."	你可以用造船器为喜欢的船制作并出售自己的涂装。
+"You can not start earlier than 2 minutes after you teleported or appeared at the start!"	传送或出现在起点后，2 分钟内不能起航！
+"An attempt was made to transition a task to a final state when it had already completed."	-
+"Begin can only be called when there is no target set. Did you forget to call End?"	-
+"Delete this boat?\nThe boat can not be recalled.\nIt's slot becomes available for a new boat."	删除这艘船？\n船将无法恢复。\n其船位将可用于新的船。
+"Target does not support MSAA for AddCopyPass. Please use the blit alternative or use non MSAA textures."	-
+"The pass indicated it will rewrite the full resource contents. Existing contents are not loaded or cleared."	-
+"This channel is for reaching out to all sailors. Try to use the other channels when possible."	此频道用于向所有水手发布消息。可以的话请尽量使用其他频道。
+"To apply a livery, click the paintbrush icon of the boat you want to apply it to"	要应用涂装，请点击目标船只的画笔图标
+"upper-left | middle-left | lower-left | upper-center | middle-center | lower-center | upper-right | middle-right | lower-right"	-
+"You switched from GPS to celestial navigation only. Your boat will not be shown in the map"	你已从 GPS 切换为仅使用天文导航，你的船将不会显示在地图上
+"No scaler profiles available. Can not load and apply profile. Add more profiles in the Adaptive Performance settings."	-
+"The pass writes to a resource twice. You can only write the same resource once within a pass."	-
+"The resource is imported in the graph. The data is stored so results are available outside the graph."	-
+"To apply a deck layout, click the winch icon of the boat you want to apply it to"	要应用甲板布局，请点击目标船只的绞盘图标
+"To create a livery, you need to copy an existing boat as livery or click a boat design"	要创建涂装，需要把现有船只复制为涂装，或点击一个船型设计
+"Unable to add or remove items because the source is not defined. Please assign a valid items source."	-
+"You can create and sell your own custom deck layout for your favorite boats with the Boat Designer."	你可以用造船器为喜欢的船制作并出售自己的甲板布局。
+"An extra centerboard to minimize drift positioned left of the center, automatically down when wind comes from the right."	位于中线左侧、用于减少横漂的辅助中插板，风从右侧来时自动放下。
+"An extra centerboard to minimize drift positioned right of the center, automatically down when wind comes from the left."	位于中线右侧、用于减少横漂的辅助中插板，风从左侧来时自动放下。
+"Call to DeinitializeLoader without an initialized manager.Please make sure to wait for initialization to complete before calling this API."	-
+"Call to StartSubsystems without an initialized manager.Please make sure to wait for initialization to complete before calling this API."	-
+"Call to StopSubsystems without an initialized manager.Please make sure to wait for initialization to complete before calling this API."	-
+"CopyPass only supported for native render pass. Please use the blit functions instead for non native render pass platforms."	-
+"Delete this instrument?\nDashboards that use this instrument will remain intact.\nIt's slot becomes available for a new instrument."	删除此仪表？\n使用此仪表的仪表盘不受影响。\n其槽位将可用于新的仪表。
+"Delete this instrument?\nIf you want to use it in the future, you will need to buy it again."	删除此仪表？\n以后要使用的话，需要重新购买。
+"Delete this livery?\nIf you want to use it in the future, you will need to buy it again."	删除此涂装？\n以后要使用的话，需要重新购买。
+"No Active Loader was found. Make sure to select your loader in the Adaptive Performance Settings for this platform."	-
+"No scaler profiles available. You can not load and apply profiles. Add more profiles in the Adaptive Performance settings."	-
+"The resource is written by this pass but no later passes are using the results. The data is discarded."	-
+"A keel that can be tilted for optimal balance. Don't use this for a retractable centerboard or a fixed keel."	可倾斜以获得最佳平衡的龙骨。不要用于可收放中插板或固定龙骨。
+"A valid UTF32 value is between 0x000000 and 0x10ffff, inclusive, and should not include surrogate codepoint values (0x00d800 ~ 0x00dfff)."	-
+"Boat did not sail offline because the auto navigation wants to follow the route, but there is no route set"	自动导航设为沿航线航行，但未设置航线，船没有离线航行
+"Delete this deck layout?\nIf you want to use it in the future, you will need to buy it again."	删除此甲板布局？\n以后要使用的话，需要重新购买。
+"Do you want to return this instrument?\nOnly possible within 24 hours and there are no boats that use it"	要退回此仪表吗？\n仅限购买后 24 小时内，且没有船在使用
+"Enable to clear all render textures when textures are freed by the graph to detect use after free of textures."	-
+"The resource is imported but the import was with the 'discard on last use' option enabled. The data is discarded."	-
+"The VisualTreeAsset contains editor-only elements that are incompatible at runtime.\nTo fix this, remove the editor elements from the VisualTreeAsset."	-
+"To create a deck layout, you need to copy an existing boat as deck layout or click a boat design"	要创建甲板布局，需要把现有船只复制为甲板布局，或点击一个船型设计
+"Beware that this boat is already made public. Anything you change will have an effect on all boats of this design"	注意：这艘船已经公开。你的任何修改都会影响此设计的所有船只
+"Delete this boat design?\nIf you want to create a new boat from this design, you need to buy it again."	删除此船型设计？\n以后要用此设计创建新船的话，需要重新购买。
+"Hatches, air vents, cushions and anything that can not move and is invisible at a large distance. Exclude any movable parts."	舱口、通风口、坐垫等不可动、远处看不见的部件。不包括任何可动部件。
+"Texture was created with with no format. The texture needs to either have a color format or a depth stencil format."	-
+"When supplying a FieldInfo for fixing up a nested type, a valid ID for that containing object must also be supplied."	-
+"A keel or centerboard that can be retracted in shallow water.\nDon't use this for a canting keel or a fixed keel."	可在浅水中收起的龙骨或中插板。\n不要用于摆动龙骨或固定龙骨。
+"Comparison function is incorrect. Compare(a, b) when a and b are different values should not return the same value as Compare(b, a)."	-
+"Couldn't load BlueNoise256Textures. If this exception appears in the Player, please check the SSAO options for ScreenSpaceAmbientOcclusion or adjust your stripping settings"	-
+"Sailing is always fun. But try to keep a close eye on what you do, what happens and how the boat behaves."	航行总是很有趣。不过要多留意自己的操作、周围的变化和船的反应。
+"SetRenderAttachment is called on a texture that has a depth format. Use a texture with a color format instead, or call SetRenderDepthAttachment."	-
+"The resource is imported in the graph but was imported with the 'clear on first use' option enabled. The data is cleared."	-
+"This pass is reading or writing a transient resource. Transient resources are always assumed to be both read and written using 'AccessFlags.ReadWrite'."	-
+"You are about to hand over this entire boat design to your friend.\n You will not have access to it any more."	你即将把整个船型设计转交给好友。\n之后你将无法再使用它。
+"Do you want to return this boat design?\nOnly possible within 24 hours and if there are no boats that use this design"	要退回此船型设计吗？\n仅限购买后 24 小时内，且没有船在使用此设计
+"The pass writes to a versioned resource handle. You can only write to unversioned resource handles to avoid branches in the resource history."	-
+"Do you want to cancel this subscription?\nOnly possible if the starts is more than 2 days ahead or within 30 minutes after subscribing"	要取消此报名吗？\n仅限距开始超过 2 天，或报名后 30 分钟内
+"The rudder part that rotates when steering at the center of the stern. Exclude the rudderblade if it can be retracted or pulled up."	船尾中央转舵时转动的舵部件。如果舵叶可收起或拉起，请不要包含舵叶。
+"UseTexture is called on a texture that is already used through SetRenderAttachment. Check your code and make sure the texture is only used once."	-
+"The rudder part that rotates when steering on the left side of the stern. Exclude the rudderblade if it can be retracted or pulled up."	船尾左侧转舵时转动的舵部件。如果舵叶可收起或拉起，请不要包含舵叶。
+"The rudder part that rotates when steering on the right side  of the stern. Exclude the rudderblade if it can be retracted or pulled up."	船尾右侧转舵时转动的舵部件。如果舵叶可收起或拉起，请不要包含舵叶。
+"Delete this livery?\nThe livery can not be sold anymore, boats that use this livery will remain intact.\nIt's slot becomes available for a new livery."	删除此涂装？\n涂装将无法再出售，使用此涂装的船只不受影响。\n其槽位将可用于新的涂装。
+"Watch out: Applying a deck layout to a boat design is irrevocable and will affect all boats from all users that were created from this design"	注意：为船型设计应用甲板布局不可撤销，并会影响所有用户用此设计创建的全部船只
+"Adaptive Performance Management has already initialized an active loader in this scene.Please make sure to stop all subsystems and deinitialize the active loader before initializing a new one."	-
+"Only the bare hull. Exclude the mast, bowsprit, trawler poles, sunroof, interior, sails, railings, stays, smaller parts that are invisible at a large distance or any movable parts."	仅裸船体。不包括桅杆、船首斜桅、拖网杆、遮阳篷、内饰、帆、栏杆、支索、远处看不见的小部件以及任何可动部件。
+"Use this if you have a rudder that can be pulled up entirely. If only the rudderblade can be pulled up, use a rudder and a rudderblade instead."	整个舵可以拉起时使用此项。如果只有舵叶可以拉起，请改用舵加舵叶。
+"Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla"	-
+"Loading timed out. Please try again or wait 20 seconds and select a different boat.\nIf the problem persists, send an email to support@sailaway.world and include your log file."	加载超时。请重试，或等待 20 秒后选择其他船只。\n如果问题仍然存在，请发送邮件至 support@sailaway.world 并附上日志文件。
+"The 2nd mizzen mast only. Not the sails, boom and stays. If the mast rotates, make sure the stays are positioned in line with the pivot and rotation axis."	仅第二根后桅，不含帆、帆杆和支索。如果桅杆会转动，请确保支索与枢轴和旋转轴对齐。
+"Delete this deck layout?\nThe deck layout can not be sold anymore, boats that use this deck layout will remain intact.\nIt's slot becomes available for a new deck layout."	删除此甲板布局？\n甲板布局将无法再出售，使用此甲板布局的船只不受影响。\n其槽位将可用于新的甲板布局。
+"Railing poles, railing, fixed stays, flagpoles, bow sprit, etc. Note that it is also possible to add default meshes for some of these later in the hardware and fittings steps."	栏杆立柱、栏杆、固定支索、旗杆、船首斜桅等。注意，其中部分部件也可以在之后的硬件和配件步骤中添加默认网格。
+"The extension on the central rudder tiller to make it possible to steer when you sit at the side of the boat. The long end should point in Z-direction (blue)."	中舵舵柄上的延长杆，坐在船舷边时也能掌舵。长端应指向 Z 方向（蓝色）。
+"The extension on the left rudder tiller to make it possible to steer when you sit at the side of the boat. The long end should point in Z-direction (blue)."	左舵舵柄上的延长杆，坐在船舷边时也能掌舵。长端应指向 Z 方向（蓝色）。
+"The extension on the right rudder tiller to make it possible to steer when you sit at the side of the boat. The long end should point in Z-direction (blue)."	右舵舵柄上的延长杆，坐在船舷边时也能掌舵。长端应指向 Z 方向（蓝色）。
+"Couldn't find the required resources for the ScreenSpaceAmbientOcclusion render feature. If this exception appears in the Player, make sure at least one ScreenSpaceAmbientOcclusion render feature is enabled or adjust your stripping settings."	-
+"Do you want to return this livery?\nOnly possible within 24 hours and there are no boats that use parts of this livery.\nUse the \"Revert to default\" button to clear the boat"	要退回此涂装吗？\n仅限购买后 24 小时内，且没有船在使用此涂装的任何部分。\n可以用“恢复默认”按钮清除船上的涂装
+"The main mast only. Not the sails, boom and stays. If the mast rotates and you added fixed stays, make sure the stays are positioned in line with the pivot and rotation axis."	仅主桅，不含帆、帆杆和支索。如果桅杆会转动且你添加了固定支索，请确保支索与枢轴和旋转轴对齐。
+"Do you want to return this deck layout?\nOnly possible within 24 hours and there are no boats that use parts of this deck layout left.\nUse the \"Revert to default\" button to clear the boat"	要退回此甲板布局吗？\n仅限购买后 24 小时内，且已没有船在使用此甲板布局的任何部分。\n可以用“恢复默认”按钮清除船上的布局
+"The RegEx engine has timed out while trying to match a pattern to an input string. This can occur for many reasons, including very large inputs or excessive backtracking caused by nested quantifiers, back-references and other factors."	-
+"The connection to the server keeps getting lost. Are you trying to run Sailaway on multiple computers with the same account?\nThis will cause malfunctions and may also cause the stored position and status of your boat to become incorrect."	与服务器的连接不断中断。你是否在多台电脑上用同一个账号运行 Sailaway？\n这会导致故障，还可能使你的船保存的位置和状态出错。
+"It would be fantastic if you would help translating Sailaway into your native language. You'd help your fellow sailors and it might even be the beginning of a community. Send an email to support@sailaway.world if your language isn't in the list yet."	如果你能帮忙把 Sailaway 翻译成你的母语，那就太好了。这能帮到其他水手，甚至可能成为一个社区的开端。如果你的语言还不在列表中，请发送邮件至 support@sailaway.world。
+"ease | ease-in | ease-out | ease-in-out | ease-in-sine | ease-out-sine | ease-in-out-sine | ease-in-cubic | ease-out-cubic | ease-in-out-cubic | ease-in-circ | ease-out-circ | ease-in-out-circ | ease-in-elastic | ease-out-elastic | ease-in-out-elastic | ease-in-back | ease-out-back | ease-in-out-back | ease-in-bounce | ease-out-bounce | ease-in-out-bounce"	-
+"To point other sailors to a nice location that you edited (in the World Editor) or a beautiful route or a website of interest, you can use the new Sailor Suggestion function. It may be very useful for new and hardened sailors to learn form others' experiences"	想向其他水手推荐你（在世界编辑器中）编辑过的好地方、一条漂亮的航线或一个有趣的网站，可以使用新的“水手推荐”功能。无论新手还是老手，借鉴他人的经验都很有帮助
+"Not all of the familiar boats in Sailaway II are available in Sailaway III. This is because it takes a lot of time to equip the models with sails, fittings, trim lines, etc.\nIt would be fantastic if you want to help with that.\nSend an email to support@sailaway.world, so I can set you up."	Sailaway II 中熟悉的船并非都已加入 Sailaway III，因为给模型配上帆、配件、调帆索等需要大量时间。\n如果你愿意帮忙，那就太好了。\n请发送邮件至 support@sailaway.world，我会为你开通权限。
+"You can create and sell your own boat designs with the Boat Designer. Upload a 3D model of the hull and the moving parts. The sails, fittings and trim lines need to be made in Sailaway, not in your 3D modeling software.\nNote that making a good looking hull shape is far less work than making a sailable boat.\nAlso, make sure you read the Boat Designer Documentation on the Sailaway website before you start."	你可以用造船器制作并出售自己的船型设计。上传船体和可动部件的 3D 模型；帆、配件和调帆索需要在 Sailaway 中制作，而不是在 3D 建模软件里。\n注意，做出好看的船体外形，比做出一艘能航行的船要容易得多。\n开始之前，请务必阅读 Sailaway 网站上的造船器文档。
+"If you are familiar with a certain area or have detailed maps of an area, you can help by editing the buoys, lights and other sea marks. This is done in the map itself.\n\nOr you could help by updating the water depths. This is done by raising or lowering the seafloor in the World Editor. Please be aware that Sailaway shows the water depth at average tide in the map, not low tide.\nAlso note that the vegetation is switched off for now."	如果你熟悉某个海域或有该海域的详细地图，可以帮忙编辑浮标、灯标和其他航标。这些直接在地图上编辑。\n\n你也可以帮忙更新水深，方法是在世界编辑器中抬升或降低海床。请注意，Sailaway 地图显示的是平均潮位下的水深，而不是低潮时的水深。\n另外请注意，植被目前处于关闭状态。
+"By default only the building contours of Open World Map are used. But a port or coast would look so much better with a little manual effort. There is a large library of objects available and if you want you can upload your own models. This is all done in the World Editor. Keep in mind that the more objects, the more vertices and the more big textures, the harder it gets for people with a slower internet connection or slower computer to load the scene.\nAlso note that the vegetation is switched off for now."	默认只使用 Open World Map 的建筑轮廓。但只要稍加手工编辑，港口或海岸就会好看得多。有一个庞大的物体库可供使用，你也可以上传自己的模型，这些都在世界编辑器中完成。请记住：物体越多、顶点越多、大纹理越多，网速或电脑较慢的玩家加载场景就越困难。\n另外请注意，植被目前处于关闭状态。
+"Sailing clubs are needed to organize events, but they are also a great way to socialize and meet other sailors. Clubs can also have a physical location and a marina (not yet in this alpha release). And clubs can participate in inter-club races. The best sailors are selected to crew a club boat that enters the competition and defends the honour of the club. A club notification board, communication channels and a webpage will also be added in a future release.\nDon't just start a club for the sake of having one. A successful club is an active club and it requires effort and time."	组织赛事需要帆船俱乐部，俱乐部也是社交、结识其他水手的好方式。俱乐部还可以拥有实际的地点和游艇码头（此 alpha 版本暂未开放），并参加俱乐部之间的比赛：选出最优秀的水手驾驶俱乐部的船参赛，捍卫俱乐部的荣誉。俱乐部公告板、交流频道和网页也会在之后的版本中加入。\n不要为了有个俱乐部而建俱乐部。成功的俱乐部是活跃的俱乐部，需要投入精力和时间。
+"258EAFA5-E914-47DA-95CA-C5AB0DC85B11"	-
+"42c5aeb7-fb77-4172-a384-34063f1bd332"	-
+"513HW@45c543"	-
+"Accelerometer"	-
+"Action"	-
+"AddCourseElement["	-
+"Again"	再来
+"AlO_ck27E4cFDB4mk1UEUPkPvfYSOq2i25cJfm-TaDhU6PONpx-u7AVwwkV1LCD_"	-
+"Altocumulus"	高积云
+"Altostratus"	高层云
+"Aluminium"	铝
+"Always"	始终
+"Analog"	-
+"Anchored"	已抛锚
+"ANSI_X3.4-1968"	-
+"ANSI_X3.4-1986"	-
+"Appearance"	外观
+"Approve"	批准
+"April"	四月
+"ar-DZ"	-
+"ar-IQ"	-
+"ar-SA"	-
+"Arrow"	-
+"ASMO-708"	-
